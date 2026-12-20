@@ -49,7 +49,7 @@ html[data-theme] .app[data-active-view] .subtabs button.active { color: var(--in
 html[data-theme] .app[data-active-view] .rail { background: var(--rail-bg); border-color: var(--line); }
 html[data-theme] .app[data-active-view] .rail-brand { color: var(--rail-ink); }
 html[data-theme] .app[data-active-view] .rail-nav { gap: 3px; }
-html[data-theme] .app[data-active-view] .rail-nav button { background: transparent; border-color: transparent; color: var(--rail-ink); padding: 8px 3px; gap: 3px; font-size: 14px; }
+html[data-theme] .app[data-active-view] .rail-nav button { background: transparent; border-color: transparent; color: var(--rail-ink); padding: 8px 3px; gap: 3px; font-size: 18px; }
 html[data-theme] .app[data-active-view] .rail-nav button svg { width: 18px; height: 18px; }
 html[data-theme] .app[data-active-view] .rail-nav button:hover { background: var(--rail-active); }
 html[data-theme] .app[data-active-view] .rail-nav button.active { background: var(--rail-active); border-left-color: #ffc074; }
@@ -73,7 +73,7 @@ html[data-theme] .definition-close { color: #f3f7ff; }
 html[data-theme] #loading { background: var(--bg); color: var(--ink); }
 html[data-theme] #loading p { color: var(--muted); }
 html[data-theme] .app[data-active-view] .theme-control { display: flex; gap: 0; flex-shrink: 0; padding-top: 10px; margin-top: 10px; border-top: 1px solid #53637d; }
-html[data-theme] .app[data-active-view] .theme-control button { flex: 1; background: transparent; color: var(--rail-ink); border-color: #66748c; border-radius: 0; padding: 5px 2px; font-size: 13px; line-height: 1.3; }
+html[data-theme] .app[data-active-view] .theme-control button { flex: 1; background: transparent; color: var(--rail-ink); border-color: #66748c; border-radius: 0; padding: 5px 2px; font-size: 18px; line-height: 1.3; }
 html[data-theme] .app[data-active-view] .theme-control button:first-child { border-radius: 3px 0 0 3px; }
 html[data-theme] .app[data-active-view] .theme-control button:last-child { border-radius: 0 3px 3px 0; border-left: 0; }
 html[data-theme] .app[data-active-view] .theme-control button[aria-pressed=true] { background: #f6c778; color: #172a46; font-weight: 700; border-color: #f6c778; }
@@ -84,9 +84,9 @@ html[data-theme] .app[data-active-view=dashboard] #refresh { background: var(--s
 html[data-theme] .app[data-active-view=dashboard] #dashboardView { grid-template-rows: 100px minmax(0,1fr) 20px; }
 html[data-theme] .app[data-active-view=dashboard] .overview-summary { border: 0; gap: 10px; }
 html[data-theme] .app[data-active-view=dashboard] .overview-stat { background: var(--surface); border: 1px solid var(--line); border-left: 3px solid var(--orange); padding: 8px 12px; border-radius: 3px; }
-html[data-theme] .app[data-active-view=dashboard] .overview-stat>strong { color: var(--metric); font-size: clamp(29px,3.2vw,43px); }
-html[data-theme] .app[data-active-view=dashboard] .overview-stat>span { color: var(--ink); font-size: 14px; }
-html[data-theme] .app[data-active-view=dashboard] .overview-stat small { color: var(--muted); font-size: 12px; }
+html[data-theme] .app[data-active-view=dashboard] .overview-stat>strong { color: var(--metric); font-size: clamp(36px,4vw,54px); }
+html[data-theme] .app[data-active-view=dashboard] .overview-stat>span { color: var(--ink); font-size: 18px; }
+html[data-theme] .app[data-active-view=dashboard] .overview-stat small { color: var(--muted); font-size: 18px; }
 html[data-theme] .app[data-active-view=dashboard] .dash-panel-title { background: var(--accent-bg); color: var(--accent-ink); }
 html[data-theme] .app[data-active-view=dashboard] .dash-panel-title h2, html[data-theme] .app[data-active-view=dashboard] .dash-panel-title>span { color: var(--accent-ink); }
 html[data-theme] .app[data-active-view=dashboard] .dash-text-button { background: transparent; color: var(--accent-ink); border-color: #ffcfaa; }
@@ -101,24 +101,24 @@ html[data-theme] .app[data-active-view=dashboard] .dash-legend span:last-child i
 @media(max-height:700px) and (min-width:761px) {
  html[data-theme] .app[data-active-view=dashboard] #dashboardView { grid-template-rows: 90px minmax(0,1fr) 17px; }
  html[data-theme] .app[data-active-view=dashboard] .overview-stat { padding: 6px 10px; }
- html[data-theme] .app[data-active-view=dashboard] .overview-stat>strong { font-size: 32px; }
+ html[data-theme] .app[data-active-view=dashboard] .overview-stat>strong { font-size: 40px; }
 }
 @media(max-width:760px) {
  html[data-theme] .app[data-active-view] .rail { grid-template-columns: auto minmax(0,1fr) auto; }
  html[data-theme] .app[data-active-view] .rail-brand { grid-row: 1; grid-column: 1; }
  html[data-theme] .app[data-active-view] .theme-control { grid-row: 1; grid-column: 2; align-self: start; justify-self: center; margin: 0; padding: 0; border: 0; width: 94px; }
- html[data-theme] .app[data-active-view] .theme-control button { font-size: 12px; padding: 6px 3px; }
+ html[data-theme] .app[data-active-view] .theme-control button { font-size: 18px; padding: 6px 3px; }
  html[data-theme] .app[data-active-view] .rail-nav.secondary { grid-row: 1; grid-column: 3; }
- html[data-theme] .app[data-active-view] .rail-nav.secondary button { font-size: 12px; padding: 6px; }
+ html[data-theme] .app[data-active-view] .rail-nav.secondary button { font-size: 18px; padding: 6px; }
  html[data-theme] .app[data-active-view] .rail-nav.primary { grid-column: 1/-1; }
- html[data-theme] .app[data-active-view] .rail-nav.primary button { font-size: 13px; }
- html[data-theme] .app[data-active-view=dashboard] .rail-nav.primary button { font-size: 11px; padding: 5px 1px; }
+ html[data-theme] .app[data-active-view] .rail-nav.primary button { font-size: 18px; }
+ html[data-theme] .app[data-active-view=dashboard] .rail-nav.primary button { font-size: 18px; padding: 5px 1px; }
  html[data-theme] .app[data-active-view=dashboard] #dashboardView { grid-template-rows: 120px minmax(0,1fr) 26px; }
  html[data-theme] .app[data-active-view=dashboard] .overview-summary { gap: 6px; }
  html[data-theme] .app[data-active-view=dashboard] .overview-stat { padding: 4px 7px; }
- html[data-theme] .app[data-active-view=dashboard] .overview-stat>strong { font-size: 25px; }
- html[data-theme] .app[data-active-view=dashboard] .overview-stat>span { font-size: 11px; }
- html[data-theme] .app[data-active-view=dashboard] .overview-stat small { font-size: 10px; }
+ html[data-theme] .app[data-active-view=dashboard] .overview-stat>strong { font-size: 31px; }
+ html[data-theme] .app[data-active-view=dashboard] .overview-stat>span { font-size: 18px; }
+ html[data-theme] .app[data-active-view=dashboard] .overview-stat small { font-size: 18px; }
 }/* All KPI groups use the same individually bordered data boxes. */
 html[data-theme] .app[data-active-view] .cards { border: 0; background: transparent; gap: 10px; }
 html[data-theme] .app[data-active-view] .cards .card { background: var(--surface); border: 1px solid var(--line); border-left: 3px solid var(--orange); border-radius: 3px; }
@@ -131,10 +131,10 @@ html[data-theme=dark] { --bg:#061923; --surface:#0e2530; --surface-alt:#183541; 
 html[data-theme=light] { --bg:#eef3f6; --surface:#fff; --surface-alt:#e5edf2; --rail-bg:#123444; --rail-active:#326278; --accent-bg:#e1eaf0; --accent-ink:#163247; --metric:#0d293c; --orange:#b5611d; --teal:#17657b; }
 html[data-theme] .app[data-active-view] { grid-template-columns:190px minmax(0,1fr); }
 html[data-theme] .app[data-active-view] .rail { height:100dvh; width:190px; padding:18px 10px; background:var(--rail-bg); border-right:1px solid var(--line); }
-html[data-theme] .app[data-active-view] .rail-brand { flex-direction:row; justify-content:center; gap:10px; padding:0 0 24px; font-size:17px; font-weight:700; letter-spacing:1px; }
+html[data-theme] .app[data-active-view] .rail-brand { flex-direction:row; justify-content:center; gap:10px; padding:0 0 24px; font-size:21px; font-weight:700; letter-spacing:1px; }
 html[data-theme] .app[data-active-view] .rail-brand svg { width:42px; height:42px; }
 html[data-theme] .app[data-active-view] .rail-nav { gap:7px; }
-html[data-theme] .app[data-active-view] .rail-nav button { flex-direction:row; justify-content:flex-start; gap:13px; padding:12px 14px; font-size:15px; min-height:46px; border-radius:5px; border-left:3px solid transparent; }
+html[data-theme] .app[data-active-view] .rail-nav button { flex-direction:row; justify-content:flex-start; gap:13px; padding:12px 14px; font-size:19px; min-height:46px; border-radius:5px; border-left:3px solid transparent; }
 html[data-theme] .app[data-active-view] .rail-nav button.active { border-left-color:var(--orange); }
 html[data-theme] .app[data-active-view] .rail-nav button[data-view=calculator] { margin:0; border:0; border-left:3px solid transparent; color:var(--rail-ink); }
 html[data-theme] .app[data-active-view] .rail-nav button[data-view=calculator].active { border-left-color:var(--orange); }
@@ -144,25 +144,25 @@ html[data-theme] .app[data-active-view] .panel,html[data-theme] .app[data-active
 html[data-theme] .app[data-active-view] .dash-panel-title { border-radius:6px 6px 0 0; border-bottom:1px solid var(--line); padding:6px 12px; }
 html[data-theme] .app[data-active-view] .filters-primary { display:grid; grid-template-columns:minmax(160px,1fr) minmax(310px,2fr) minmax(185px,1fr); align-items:start; padding:12px 16px; gap:18px; }
 html[data-theme] .app[data-active-view] .date-controls { grid-template-columns:1fr 1fr; gap:5px 8px; }
-html[data-theme] .app[data-active-view] .filter-caption { margin:0 0 5px; font-size:13px; }
+html[data-theme] .app[data-active-view] .filter-caption { margin:0 0 5px; font-size:18px; }
 html[data-theme] .app[data-active-view] .date-field label { display:none; }
-html[data-theme] .app[data-active-view] .filter-field>label { font-size:13px; margin:0 0 5px; }
+html[data-theme] .app[data-active-view] .filter-field>label { font-size:18px; margin:0 0 5px; }
 html[data-theme] .app[data-active-view] .resolution-field { display:block; grid-column:auto; }
 html[data-theme] .app[data-active-view] .resolution-field .segmented { width:100%; min-height:40px; }
 html[data-theme] .app[data-active-view] .preset { justify-content:flex-end; }
-html[data-theme] .app[data-active-view] .preset button { min-height:25px; padding:2px 9px; font-size:12px; }
-html[data-theme] .app[data-active-view] .filter-context { padding:7px 16px; font-size:12px; }
-html[data-theme] .app[data-active-view] .chart-options>summary { padding:9px 16px; font-size:14px; }
-.metric-change { display:block; font-size:13px; font-weight:650; color:var(--teal); line-height:1.2; margin-top:5px; font-variant-numeric:tabular-nums; }
-.metric-change small { display:block; color:var(--muted); font-size:11px; font-weight:400; margin:2px 0 0!important; }
+html[data-theme] .app[data-active-view] .preset button { min-height:25px; padding:2px 9px; font-size:18px; }
+html[data-theme] .app[data-active-view] .filter-context { padding:7px 16px; font-size:18px; }
+html[data-theme] .app[data-active-view] .chart-options>summary { padding:9px 16px; font-size:18px; }
+.metric-change { display:block; font-size:18px; font-weight:650; color:var(--teal); line-height:1.2; margin-top:5px; font-variant-numeric:tabular-nums; }
+.metric-change small { display:block; color:var(--muted); font-size:18px; font-weight:400; margin:2px 0 0!important; }
 .metric-change.neutral { color:var(--muted); }
 html[data-theme] .app[data-active-view=dashboard] #dashboardView { grid-template-rows:120px minmax(0,1fr) 20px; }
 html[data-theme] .app[data-active-view=dashboard] .overview-stat { border-radius:6px; padding:8px 12px; }
-html[data-theme] .app[data-active-view=dashboard] .overview-stat>strong { font-size:clamp(26px,2.8vw,38px); }
-html[data-theme] .app[data-active-view=dashboard] .overview-stat .metric-change { font-size:12px; }
+html[data-theme] .app[data-active-view=dashboard] .overview-stat>strong { font-size:clamp(33px,3.5vw,48px); }
+html[data-theme] .app[data-active-view=dashboard] .overview-stat .metric-change { font-size:18px; }
 html[data-theme] .app[data-active-view=dashboard] .overview-stat>span.help-target { cursor:pointer; text-decoration:underline dotted; text-underline-offset:3px; }
 html[data-theme] .app[data-active-view=dashboard] .latest-bus-row { grid-template-columns:1fr auto auto; gap:2px 6px; }
-html[data-theme] .app[data-active-view=dashboard] .latest-bus-row .metric-change { grid-column:3;grid-row:1;margin:0;font-size:11px; }
+html[data-theme] .app[data-active-view=dashboard] .latest-bus-row .metric-change { grid-column:3;grid-row:1;margin:0;font-size:18px; }
 html[data-theme] .app[data-active-view=dashboard] .latest-bus-row .metric-change small { display:none; }
 html[data-theme] .app[data-active-view=dashboard] .bus-price-track { display:none; }
 @media(max-width:1100px) { html[data-theme] .app[data-active-view] .filters-primary {grid-template-columns:160px 1fr;} html[data-theme] .app[data-active-view] .resolution-field {grid-column:1/-1;display:flex;align-items:center;gap:12px;} html[data-theme] .app[data-active-view] .resolution-field .segmented {width:250px;} }
@@ -170,19 +170,19 @@ html[data-theme] .app[data-active-view=dashboard] .bus-price-track { display:non
  html[data-theme] .app[data-active-view] {display:block;}
  html[data-theme] .app[data-active-view=dashboard] {display:grid;grid-template-columns:1fr;grid-template-rows:99px minmax(0,1fr);}
  html[data-theme] .app[data-active-view] .rail {width:100%;height:auto;padding:6px 10px;}
- html[data-theme] .app[data-active-view] .rail-brand {font-size:12px;padding:0;gap:4px;}
+ html[data-theme] .app[data-active-view] .rail-brand {font-size:18px;padding:0;gap:4px;}
  html[data-theme] .app[data-active-view] .rail-brand svg {width:26px;height:26px;}
  html[data-theme] .app[data-active-view] .rail-nav.primary {display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:2px;}
- html[data-theme] .app[data-active-view] .rail-nav.primary button {flex-direction:column;justify-content:center;gap:2px;padding:5px 1px;font-size:11px;min-height:44px;border-left:0;}
+ html[data-theme] .app[data-active-view] .rail-nav.primary button {flex-direction:column;justify-content:center;gap:2px;padding:5px 1px;font-size:18px;min-height:44px;border-left:0;}
  html[data-theme] .app[data-active-view] .rail-nav.secondary {margin:0;padding:0;}
- html[data-theme] .app[data-active-view] .rail-nav.secondary button {padding:5px;font-size:12px;min-height:0;}
+ html[data-theme] .app[data-active-view] .rail-nav.secondary button {padding:5px;font-size:18px;min-height:0;}
  html[data-theme] .app[data-active-view] .main {padding:10px;}
  html[data-theme] .app[data-active-view] .filters-primary {grid-template-columns:1fr;}
  html[data-theme] .app[data-active-view] .resolution-field {grid-column:auto;}
  html[data-theme] .app[data-active-view=dashboard] #dashboardView {grid-template-rows:150px minmax(0,1fr) 26px;}
  html[data-theme] .app[data-active-view=dashboard] .overview-stat {padding:4px 6px;}
- html[data-theme] .app[data-active-view=dashboard] .overview-stat>strong {font-size:24px;}
- html[data-theme] .app[data-active-view=dashboard] .overview-stat .metric-change small {font-size:9px;}
+ html[data-theme] .app[data-active-view=dashboard] .overview-stat>strong {font-size:30px;}
+ html[data-theme] .app[data-active-view=dashboard] .overview-stat .metric-change small {font-size:18px;}
 }@media(min-width:761px) and (max-width:1100px) {
  html[data-theme] .app[data-active-view=dashboard] {height:auto;min-height:100dvh;overflow:visible;}
  html[data-theme] .app[data-active-view=dashboard] .main {height:auto;display:block;overflow:visible;}
@@ -203,14 +203,14 @@ html[data-theme] .app[data-active-view=dashboard] .bus-price-track { display:non
 html[data-theme] .app[data-active-view] {grid-template-columns:208px minmax(0,1fr);}
 html[data-theme] .app[data-active-view] .rail {width:208px;padding:20px 10px 125px; background:linear-gradient(160deg,#123442,#06202e);overflow:hidden;}
 html[data-theme] .app[data-active-view] .rail-brand {display:grid;grid-template-columns:45px auto;gap:8px 12px;justify-content:start;padding:0 15px 26px;align-items:center;}
-html[data-theme] .app[data-active-view] .rail-brand>span {font-size:19px;line-height:1.08;letter-spacing:.5px;}
-html[data-theme] .app[data-active-view] .rail-brand>small {grid-column:1/-1;font-size:14px;letter-spacing:0;font-weight:400;white-space:nowrap;}
+html[data-theme] .app[data-active-view] .rail-brand>span {font-size:24px;line-height:1.08;letter-spacing:.5px;}
+html[data-theme] .app[data-active-view] .rail-brand>small {grid-column:1/-1;font-size:18px;letter-spacing:0;font-weight:400;white-space:nowrap;}
 html[data-theme] .app[data-active-view] .rail-brand svg {width:44px;height:44px;}
 html[data-theme] .app[data-active-view] .rail-brand svg rect {display:none;}
 html[data-theme] .app[data-active-view] .rail-nav button {min-height:43px;padding:9px 15px;font-weight:500;}
 html[data-theme] .app[data-active-view] .rail-nav button svg {width:21px;height:21px;}
 html[data-theme] .app[data-active-view] .rail-nav button.active {background:#2b5c6e;border-left:4px solid #e58b39;}
-html[data-theme] .app[data-active-view] .reference-label {margin-top:18px;padding:17px 15px 8px;border-top:1px solid #54808d;color:#b6d0da;font-size:12px;font-weight:600;letter-spacing:1px;}
+html[data-theme] .app[data-active-view] .reference-label {margin-top:18px;padding:17px 15px 8px;border-top:1px solid #54808d;color:#b6d0da;font-size:18px;font-weight:600;letter-spacing:1px;}
 html[data-theme] .app[data-active-view] .rail-nav.secondary {margin-top:0;padding-top:0;border-top:0;}
 html[data-theme] .app[data-active-view] .theme-control {margin-top:auto;position:relative;z-index:2;}
 .rail-landscape {position:absolute;left:0;bottom:0;width:100%;height:125px;pointer-events:none;}
@@ -232,7 +232,7 @@ html[data-theme=light] .overview-stat:first-child .metric-change.up,html[data-th
  html[data-theme] .app[data-active-view] {grid-template-columns:1fr;}
  html[data-theme] .app[data-active-view] .rail {width:100%;padding:5px 10px;overflow:visible;background:#0a2635;}
  html[data-theme] .app[data-active-view] .rail-brand {display:flex;padding:0;gap:5px;}
- html[data-theme] .app[data-active-view] .rail-brand>span {font-size:11px;}
+ html[data-theme] .app[data-active-view] .rail-brand>span {font-size:18px;}
  html[data-theme] .app[data-active-view] .rail-brand svg {width:25px;height:25px;}
  html[data-theme] .app[data-active-view] .rail-brand>small,.rail-landscape,.reference-label {display:none;}
  html[data-theme] .app[data-active-view] .rail-nav button {min-height:0;padding:5px 2px;}
@@ -246,32 +246,32 @@ html[data-theme] .app[data-active-view] .latest-bus-row .metric-change.down {col
 html[data-theme] .app[data-active-view] .overview-stat:first-child .metric-change.up,
 html[data-theme] .app[data-active-view] .latest-bus-row .metric-change.up {color:var(--decrease)!important;}
 .dashboard-price-controls {display:flex;gap:6px;align-items:center;flex-wrap:wrap;}
-.dashboard-price-controls select {font-size:12px;min-height:30px;max-width:170px;padding:4px 7px;}
-.dashboard-forecast-note {padding:5px 10px 7px;border-top:1px solid var(--line);font-size:11px;line-height:1.4;position:relative;}
+.dashboard-price-controls select {font-size:18px;min-height:30px;max-width:170px;padding:4px 7px;}
+.dashboard-forecast-note {padding:5px 10px 7px;border-top:1px solid var(--line);font-size:18px;line-height:1.4;position:relative;}
 .dashboard-forecast-note>strong,.dashboard-forecast-note>span {display:block;}
-.dashboard-forecast-note>strong {font-size:12px;color:var(--ink);}
+.dashboard-forecast-note>strong {font-size:18px;color:var(--ink);}
 .dashboard-forecast-note details summary {cursor:pointer;text-decoration:underline;}
-.dashboard-forecast-note details[open] p {position:absolute;z-index:15;right:0;bottom:20px;width:min(440px,90vw);max-height:200px;overflow:auto;padding:12px;background:var(--surface);border:1px solid var(--line);box-shadow:0 8px 24px #0005;font-size:12px;}
+.dashboard-forecast-note details[open] p {position:absolute;z-index:15;right:0;bottom:20px;width:min(440px,90vw);max-height:200px;overflow:auto;padding:12px;background:var(--surface);border:1px solid var(--line);box-shadow:0 8px 24px #0005;font-size:18px;}
 /* Market price forecast and shared, right-aligned comparison indicators. */
 .market-forecast {margin:14px 0;padding:16px;}
 .market-forecast .panel-head {display:flex;justify-content:space-between;align-items:center;gap:14px;flex-wrap:wrap;}
 .market-forecast-controls {display:flex;align-items:end;gap:12px;flex-wrap:wrap;}
-.market-forecast-controls label {display:grid;gap:5px;font-size:12px;font-weight:600;}
+.market-forecast-controls label {display:grid;gap:5px;font-size:18px;font-weight:600;}
 .market-forecast-controls select {min-height:36px;min-width:140px;}
 .market-forecast-chart {height:300px;position:relative;margin-top:12px;}
 #marketForecastStatus {display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:12px;margin-top:14px;}
 #marketForecastStatus>div {padding:10px 12px;border:1px solid var(--line);border-left:3px solid var(--orange);}
 #marketForecastStatus span,#marketForecastStatus strong {display:block;}
-#marketForecastStatus span {font-size:12px;line-height:1.5;}
-#marketForecastStatus strong {font-size:23px;color:var(--ink);margin:4px 0;}
-.forecast-method {font-size:13px;line-height:1.6;margin-top:8px;}
+#marketForecastStatus span {font-size:18px;line-height:1.5;}
+#marketForecastStatus strong {font-size:29px;color:var(--ink);margin:4px 0;}
+.forecast-method {font-size:18px;line-height:1.6;margin-top:8px;}
 .forecast-method summary {cursor:pointer;color:var(--ink);font-weight:600;}
 #marketForecastMethod {max-width:1000px;padding:10px 0;}
 html[data-theme] .app[data-active-view=dashboard] .overview-stat {display:grid;grid-template-columns:minmax(0,1fr) auto;grid-template-rows:auto auto;gap:3px 8px;align-content:center;}
-html[data-theme] .app[data-active-view=dashboard] .overview-stat>strong {grid-column:1;grid-row:1;font-size:clamp(24px,2.6vw,35px);}
-html[data-theme] .app[data-active-view=dashboard] .overview-stat>span:not(.metric-change) {grid-column:1;grid-row:2;font-size:12px;}
-html[data-theme] .app[data-active-view=dashboard] .overview-stat>.metric-change {grid-column:2;grid-row:1/3;margin:0;text-align:right;align-self:center;font-size:12px;max-width:90px;}
-html[data-theme] .app[data-active-view=dashboard] .overview-stat>.metric-change small {font-size:10px;line-height:1.3;}
+html[data-theme] .app[data-active-view=dashboard] .overview-stat>strong {grid-column:1;grid-row:1;font-size:clamp(30px,3.25vw,44px);}
+html[data-theme] .app[data-active-view=dashboard] .overview-stat>span:not(.metric-change) {grid-column:1;grid-row:2;font-size:18px;}
+html[data-theme] .app[data-active-view=dashboard] .overview-stat>.metric-change {grid-column:2;grid-row:1/3;margin:0;text-align:right;align-self:center;font-size:18px;max-width:90px;}
+html[data-theme] .app[data-active-view=dashboard] .overview-stat>.metric-change small {font-size:18px;line-height:1.3;}
 html[data-theme] .app[data-active-view] .card:has(>.metric-change) {position:relative;padding-right:112px;}
 html[data-theme] .app[data-active-view] .card>.metric-change {position:absolute;right:10px;top:50%;transform:translateY(-50%);margin:0;text-align:right;max-width:96px;}
 @media(max-width:760px){#marketForecastStatus{grid-template-columns:1fr;}.market-forecast-controls{width:100%;}.market-forecast-controls select{min-width:120px;}.market-forecast-chart{height:260px;}}
@@ -280,7 +280,7 @@ html[data-theme] .app[data-active-view] .card>.metric-change small {white-space:
 html[data-theme] .app[data-active-view] .card:has(>.metric-change) {display:grid;grid-template-columns:minmax(0,1fr) 80px;column-gap:8px;align-content:start;padding-right:14px;}
 html[data-theme] .app[data-active-view] .card:has(>.metric-change)>:not(.value):not(.metric-change) {grid-column:1/-1;}
 html[data-theme] .app[data-active-view] .card:has(>.metric-change)>.value {grid-column:1;grid-row:2;}
-html[data-theme] .app[data-active-view] .card>.metric-change {position:static;transform:none;grid-column:2;grid-row:2;align-self:center;max-width:80px;font-size:12px;}
+html[data-theme] .app[data-active-view] .card>.metric-change {position:static;transform:none;grid-column:2;grid-row:2;align-self:center;max-width:80px;font-size:18px;}
 /* Bus Map is a source-based electrical schematic, independent of price filters. */
 html[data-theme] .app[data-active-view=map] .connection,
 html[data-theme] .app[data-active-view=map] .footer {display:none;}
@@ -288,7 +288,7 @@ html[data-theme] .app[data-active-view=map] .footer {display:none;}
 .network-panel .panel-head {display:flex;justify-content:space-between;align-items:center;gap:12px;flex-wrap:wrap;}
 .network-zoom {display:flex;gap:4px;}
 html[data-theme] .network-zoom button[aria-pressed=true] {background:var(--accent-bg);border-color:var(--orange);font-weight:700;}
-.network-legend {display:flex;gap:14px;flex-wrap:wrap;padding:12px 0;font-size:12px;color:var(--ink);}
+.network-legend {display:flex;gap:14px;flex-wrap:wrap;padding:12px 0;font-size:18px;color:var(--ink);}
 .network-legend span {display:inline-flex;gap:6px;align-items:center;}
 .network-legend i {display:inline-block;width:20px;height:4px;}
 .network-legend .network-highlight-key {height:12px;background:#fff1c2;border:2px solid #a86700;}
@@ -297,67 +297,67 @@ html[data-theme] .network-zoom button[aria-pressed=true] {background:var(--accen
 .network-node {cursor:pointer;}
 .network-node rect {fill:#ffe391;fill-opacity:.34;stroke:#ac6800;stroke-width:.55;}
 .network-node circle {fill:#fff3c6;stroke:#925500;stroke-width:.35;}
-.network-node text {fill:#192d42;font:bold 3px Arial,sans-serif;pointer-events:none;}
+.network-node text {fill:#192d42;font:bold 3.75px Arial,sans-serif;pointer-events:none;}
 .network-node:is(.selected,:hover,:focus) rect {fill-opacity:.7;stroke:#123e61;stroke-width:.8;}
-.network-selection {display:grid;gap:4px;min-height:56px;padding:12px;border-left:3px solid #b96f18;margin-top:12px;background:var(--surface-alt);color:var(--ink);font-size:14px;line-height:1.5;}
-.network-note,.network-definitions p,.network-reference p {font-size:13px;line-height:1.6;color:var(--ink);}
+.network-selection {display:grid;gap:4px;min-height:56px;padding:12px;border-left:3px solid #b96f18;margin-top:12px;background:var(--surface-alt);color:var(--ink);font-size:18px;line-height:1.5;}
+.network-note,.network-definitions p,.network-reference p {font-size:18px;line-height:1.6;color:var(--ink);}
 .network-node-grid {display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:10px;margin:12px 0;}
-html[data-theme] .network-node-grid button {display:grid;align-content:start;gap:7px;text-align:left;white-space:normal;padding:12px;font-size:13px;line-height:1.5;}
-.network-node-grid button b {font-size:14px;}
+html[data-theme] .network-node-grid button {display:grid;align-content:start;gap:7px;text-align:left;white-space:normal;padding:12px;font-size:18px;line-height:1.5;}
+.network-node-grid button b {font-size:18px;}
 html[data-theme] .network-node-grid button.selected {border-color:#a86700;background:#fff4d8;}
 @media(max-width:900px){.network-node-grid{grid-template-columns:repeat(2,minmax(0,1fr));}}
 @media(max-width:600px){.network-node-grid{grid-template-columns:1fr;}.network-panel,.network-definitions,.network-reference{padding:12px;}.network-scroll{max-height:55vh;}}
 /* Compact geographic context beside the selected source-diagram excerpt. */
 .network-split {display:grid;grid-template-columns:minmax(260px,.85fr) minmax(0,1.65fr);gap:16px;align-items:stretch;}
 .network-split>.panel {margin:0;padding:16px;min-width:0;}
-.network-split h2 {font-size:17px;margin:0;}
-.network-split .panel-sub {font-size:12px;margin-top:5px;}
+.network-split h2 {font-size:21px;margin:0;}
+.network-split .panel-sub {font-size:18px;margin-top:5px;}
 .network-geography {display:flex;flex-direction:column;}
 #networkPanay {width:100%;height:390px;background:var(--map-water);margin-top:16px;}
 .network-station path {stroke:#183e59;stroke-width:1.5;}
 .network-station circle {fill:#b9650d;stroke:white;stroke-width:2;}
 .network-station {cursor:pointer;}
-.network-station text {fill:var(--ink);font:13px Arial,sans-serif;}
+.network-station text {fill:var(--ink);font:18px Arial,sans-serif;}
 .network-station.selected circle,.network-station:hover circle,.network-station:focus circle {fill:#ef9d32;stroke:#183e59;}
-.network-island-label {font:600 19px Arial,sans-serif;letter-spacing:4px;fill:var(--ink);}
-.network-north {font:12px Arial,sans-serif;fill:var(--ink);}
-.network-station-hint {font-size:12px;line-height:1.5;min-height:44px;padding:10px 0 0;color:var(--muted);}
+.network-island-label {font:600 24px Arial,sans-serif;letter-spacing:4px;fill:var(--ink);}
+.network-north {font:18px Arial,sans-serif;fill:var(--ink);}
+.network-station-hint {font-size:18px;line-height:1.5;min-height:44px;padding:10px 0 0;color:var(--muted);}
 .network-split .network-panel .panel-head {align-items:start;}
 .network-views {display:flex;gap:5px;flex-wrap:wrap;margin-top:14px;}
-.network-views button,.network-zoom button {font-size:12px;padding:6px 9px;}
+.network-views button,.network-zoom button {font-size:18px;padding:6px 9px;}
 html[data-theme] .network-views button[aria-pressed=true] {background:var(--surface-alt);border-color:var(--orange);font-weight:650;}
-.network-split .network-legend {font-size:11px;gap:9px;}
+.network-split .network-legend {font-size:18px;gap:9px;}
 .network-canvas {position:relative;}
 .network-split .network-scroll {height:320px;max-height:none;min-height:0;}
 .network-split #networkDiagram {height:100%;width:100%;}
-.network-split .network-note {font-size:12px;line-height:1.5;margin:10px 0 0;}
-.network-popover {position:absolute;z-index:10;max-width:min(290px,calc(100% - 16px));padding:12px 30px 12px 12px;background:#fffdf7;border:1px solid #ac6800;box-shadow:0 5px 18px #102d4533;color:var(--ink);font-size:13px;line-height:1.5;}
+.network-split .network-note {font-size:18px;line-height:1.5;margin:10px 0 0;}
+.network-popover {position:absolute;z-index:10;max-width:min(290px,calc(100% - 16px));padding:12px 30px 12px 12px;background:#fffdf7;border:1px solid #ac6800;box-shadow:0 5px 18px #102d4533;color:var(--ink);font-size:18px;line-height:1.5;}
 .network-popover[hidden] {display:none;}
 .network-popover strong,.network-popover span {display:block;}
 .network-popover strong {margin-bottom:5px;}
-.network-popover button {position:absolute;right:4px;top:4px;border:0;font-size:19px;padding:0 5px;background:transparent;}
-.network-reference-compact {display:flex;gap:8px 16px;align-items:start;flex-wrap:wrap;font-size:12px;line-height:1.6;margin-top:14px;color:var(--muted);}
+.network-popover button {position:absolute;right:4px;top:4px;border:0;font-size:24px;padding:0 5px;background:transparent;}
+.network-reference-compact {display:flex;gap:8px 16px;align-items:start;flex-wrap:wrap;font-size:18px;line-height:1.6;margin-top:14px;color:var(--muted);}
 .network-reference-compact details {width:100%;}
 .network-reference-compact summary {cursor:pointer;}
 .network-reference-compact p {max-width:1000px;}
 @media(max-width:1000px){.network-split{grid-template-columns:1fr;}#networkPanay{height:300px;}.network-split .network-scroll{height:330px;}}
-.network-station text {font-size:18px;}
-.network-station text:first-of-type {font-size:20px;font-weight:600;}
-.network-island-label {font-size:22px;}
-.network-north {font-size:18px;}
+.network-station text {font-size:23px;}
+.network-station text:first-of-type {font-size:25px;font-weight:600;}
+.network-island-label {font-size:28px;}
+.network-north {font-size:23px;}
 .network-station-hint {height:64px;min-height:64px;overflow:auto;}
 .network-station {pointer-events:bounding-box;}
 /* Brief interpretation below both maps, with room on short desktop screens. */
 .network-explanation {border-top:1px solid var(--line);margin-top:12px;padding-top:10px;color:var(--ink);}
-.network-explanation h2 {font-size:14px;margin:0 0 6px;}
+.network-explanation h2 {font-size:18px;margin:0 0 6px;}
 .network-explanation-grid {display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:18px;}
-.network-explanation-grid p {font-size:12px;line-height:1.45;margin:0;}
+.network-explanation-grid p {font-size:18px;line-height:1.45;margin:0;}
 .network-explanation-grid strong {display:block;margin-bottom:3px;}
 .network-reference-compact {margin-top:10px;gap:3px 14px;}
 @media(min-width:1001px){
  #networkPanay {height:clamp(240px,calc(100dvh - 430px),390px);margin-top:10px;}
  .network-split .network-scroll {height:clamp(170px,calc(100dvh - 500px),330px);}
- .network-station-hint {height:48px;min-height:48px;font-size:11px;line-height:1.4;}
+ .network-station-hint {height:48px;min-height:48px;font-size:18px;line-height:1.4;}
  .network-split>.panel {padding:14px;}
 }
 @media(max-width:760px){.network-explanation-grid{grid-template-columns:1fr;gap:10px;}}
@@ -367,22 +367,22 @@ html[data-theme] .network-views button[aria-pressed=true] {background:var(--surf
 .network-reference-compact details[open]{width:100%;}
 /* Official ILECO I supply portfolio: capacity, never energy shares. */
 .app[data-active-view=dashboard] .supplier-total {display:flex;align-items:baseline;gap:10px;flex-wrap:wrap;}
-.app[data-active-view=dashboard] .supplier-total strong {font-size:26px;line-height:1.15;}
-.app[data-active-view=dashboard] .supplier-total small {font-size:14px;}
-.app[data-active-view=dashboard] .supplier-total span {font-size:11px;}
+.app[data-active-view=dashboard] .supplier-total strong {font-size:33px;line-height:1.15;}
+.app[data-active-view=dashboard] .supplier-total small {font-size:18px;}
+.app[data-active-view=dashboard] .supplier-total span {font-size:18px;}
 .app[data-active-view=dashboard] .supplier-stack {display:flex;min-height:14px;gap:2px;margin:3px 0;}
-.app[data-active-view=dashboard] .supplier-list {list-style:none;padding:0;margin:0;display:grid;grid-template-columns:1fr 1fr;gap:3px 12px;font-size:12px;}
+.app[data-active-view=dashboard] .supplier-list {list-style:none;padding:0;margin:0;display:grid;grid-template-columns:1fr 1fr;gap:3px 12px;font-size:18px;}
 .app[data-active-view=dashboard] .supplier-list li {display:flex;justify-content:space-between;gap:5px;}
 .app[data-active-view=dashboard] .supplier-list i {display:inline-block;width:8px;height:8px;margin-right:5px;}
-.app[data-active-view=dashboard] .supplier-details {font-size:11px;position:relative;}
+.app[data-active-view=dashboard] .supplier-details {font-size:18px;position:relative;}
 .app[data-active-view=dashboard] .supplier-details summary {cursor:pointer;text-decoration:underline;}
 .app[data-active-view=dashboard] .supplier-details[open] {position:absolute;bottom:30px;left:8px;right:8px;background:#fff;border:1px solid #9ab0be;padding:10px;z-index:8;box-shadow:0 3px 12px #10334322;max-height:230px;overflow:auto;}
 .app[data-active-view=dashboard] .dash-supplier-body {position:relative;}
-.app[data-active-view=dashboard] .supplier-source {font-size:10px;line-height:1.4;}
-.app[data-active-view=dashboard] .supplier-source a {font-size:10px;}
+.app[data-active-view=dashboard] .supplier-source {font-size:18px;line-height:1.4;}
+.app[data-active-view=dashboard] .supplier-source a {font-size:18px;}
 @media(max-width:600px){.app[data-active-view=dashboard] .supplier-list{grid-template-columns:1fr;}}
 /* Preserve the supplied official logo colors on a neutral backing. */
 html[data-theme] .app[data-active-view] .rail-brand .ileco-logo {width:48px;height:50px;object-fit:contain;background:#fff;padding:3px;border:1px solid #a0b5bd;box-sizing:border-box;}
-html[data-theme] .app[data-active-view] .rail-brand .academic-note {display:block;grid-column:1/-1;font-size:11px;line-height:1.45;white-space:normal;color:#d9e6eb;border-top:1px solid #486975;padding-top:7px;margin-top:2px;}
+html[data-theme] .app[data-active-view] .rail-brand .academic-note {display:block;grid-column:1/-1;font-size:18px;line-height:1.45;white-space:normal;color:#d9e6eb;border-top:1px solid #486975;padding-top:7px;margin-top:2px;}
 .project-emblem .ileco-logo {width:90px;height:94px;object-fit:contain;background:#fff;padding:4px;}
-@media(max-width:760px){html[data-theme] .app[data-active-view] .rail-brand{display:grid;grid-template-columns:32px auto;gap:3px 8px;}html[data-theme] .app[data-active-view] .rail-brand .ileco-logo{width:30px;height:32px;}html[data-theme] .app[data-active-view] .rail-brand .academic-note{font-size:10px;padding-top:2px;margin:0;}}
+@media(max-width:760px){html[data-theme] .app[data-active-view] .rail-brand{display:grid;grid-template-columns:32px auto;gap:3px 8px;}html[data-theme] .app[data-active-view] .rail-brand .ileco-logo{width:30px;height:32px;}html[data-theme] .app[data-active-view] .rail-brand .academic-note{font-size:18px;padding-top:2px;margin:0;}}

@@ -268,8 +268,8 @@ function enhanceMarketCharts() {
   const width = profile.getBoundingClientRect().width;
   installChartInspector(profile, {
     count: 24,
-    index: px => px < 51 || px > width - 14 ? -1 : Math.round((px - 51) / (width - 65) * 23),
-    x: index => 51 + index / 23 * (width - 65),
+    index: px => px < 72 || px > width - 20 ? -1 : Math.round((px - 72) / (width - 92) * 23),
+    x: index => 72 + index / 23 * (width - 92),
     content: index => '<strong>' + String(index).padStart(2, '0') + ':00–' + String((index + 1) % 24).padStart(2, '0') + ':00 PHT</strong>' + chartRows([{ color: '#b9650d', label: 'Mean nodal price', value: num(mean(hourly[index])) + ' ' + unit('LMP') }]) + '<div class="inspector-note">' + hourly[index].filter(Number.isFinite).length + ' available five-minute prices</div>'
   });
   const nodeNames = Object.keys(D.nodes);
@@ -283,8 +283,8 @@ function enhanceMarketCharts() {
 
 function drawAnalyticalSeries(id, series, options = {}) {
   const { c, w, h, el } = canvas(id);
-  if (options.compact) c.font = '13px Segoe UI, Arial';
-  const L = options.compact ? 48 : 56, R = options.compact ? 12 : 24, T = options.compact ? 19 : 30, B = options.compact ? 28 : 36, pw = w - L - R, ph = h - T - B;
+  if (options.compact) c.font = '18px Segoe UI, Arial';
+  const L = options.compact ? 72 : 84, R = options.compact ? 18 : 24, T = options.compact ? 30 : 36, B = options.compact ? 42 : 48, pw = w - L - R, ph = h - T - B;
   const all = series.flatMap(item => item.data.filter(point => point.y != null));
   if (!all.length) return;
   const xmin = options.xmin ?? Math.min(...all.map(point => point.x));
@@ -309,7 +309,8 @@ function drawAnalyticalSeries(id, series, options = {}) {
     c.fillText(num(hi - (hi - lo) * i / divisions, options.decimals ?? 0), L - 9, yy + 4);
   }
   const ticks = options.ticks || Array.from({ length: 5 }, (_, i) => Math.round(xmin + (xmax - xmin) * i / 4));
-  const stride = options.compact && w < 360 ? 2 : w < 500 && ticks.length > 6 ? 2 : 1;
+  const maxTickWidth = Math.max(...ticks.map(tick => c.measureText(options.formatX ? options.formatX(tick) : String(tick)).width));
+  const stride = Math.max(1, Math.ceil((maxTickWidth + 12) / Math.max(1, pw / Math.max(1, ticks.length - 1))));
   ticks.forEach((tick, i) => {
     if (i % stride && i !== ticks.length - 1) return;
     c.textAlign = i === 0 ? 'left' : i === ticks.length - 1 ? 'right' : 'center';

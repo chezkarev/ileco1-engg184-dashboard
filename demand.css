@@ -1,55 +1,55 @@
 /* Monthly purchase dashboard; shared semantic colors follow the existing site. */
 #demandView { min-width:0; }
 .purchase-intro { display:flex; justify-content:space-between; align-items:center; gap:24px; margin:8px 0 22px; }
-.purchase-intro h2 { font-size:27px; margin:6px 0; color:var(--ink); }
+.purchase-intro h2 { font-size:34px; margin:6px 0; color:var(--ink); }
 .purchase-intro p { margin:0; color:var(--muted); }
-.purchase-vintage { font-size:12px; line-height:1.7; text-align:right; color:var(--muted); }
+.purchase-vintage { font-size:18px; line-height:1.7; text-align:right; color:var(--muted); }
 .purchase-tabs { display:flex; flex-wrap:wrap; gap:6px; margin-bottom:20px; }
-.purchase-tabs button { padding:12px 17px; white-space:normal; text-align:left; font-size:13px; }
+.purchase-tabs button { padding:12px 17px; white-space:normal; text-align:left; font-size:18px; }
 .purchase-tabs button.active { background:var(--ink); color:var(--surface); }
 .purchase-controls { display:flex; flex-wrap:wrap; padding:15px 18px; margin-bottom:18px; gap:16px 28px; }
-.purchase-controls label,.purchase-filters label { display:flex; flex-direction:column; gap:7px; font-size:12px; color:var(--muted); font-weight:600; }
+.purchase-controls label,.purchase-filters label { display:flex; flex-direction:column; gap:7px; font-size:18px; color:var(--muted); font-weight:600; }
 .purchase-controls select,.purchase-filters select { min-height:39px; font:inherit; color:var(--ink); background:var(--surface); border:1px solid var(--line); border-radius:5px; padding:8px 30px 8px 10px; max-width:100%; }
 .purchase-cards { display:grid; grid-template-columns:repeat(4,minmax(0,1fr)); gap:14px; margin-bottom:20px; }
 .purchase-cards .card { min-width:0; padding:18px 16px; background:var(--surface); border:1px solid var(--line); border-radius:8px; }
-.purchase-cards .label { font-size:12px; min-height:32px; }
-.purchase-cards .value { color:var(--metric); font-size:clamp(22px,2.3vw,35px); line-height:1.35; white-space:normal; }
-.purchase-cards .value small { font-size:12px; }
-.purchase-cards .foot { font-size:11px; line-height:1.6; margin-top:7px; }
+.purchase-cards .label { font-size:18px; min-height:32px; }
+.purchase-cards .value { color:var(--metric); font-size:clamp(28px,2.88vw,44px); line-height:1.35; white-space:normal; }
+.purchase-cards .value small { font-size:18px; }
+.purchase-cards .foot { font-size:18px; line-height:1.6; margin-top:7px; }
 .purchase-grid { display:grid; grid-template-columns:repeat(2,minmax(0,1fr)); gap:20px; margin-bottom:20px; align-items:start; }
 .purchase-panel { min-width:0; margin-bottom:20px; padding:21px; }
 .purchase-grid>.purchase-panel { margin-bottom:0; }
-.purchase-panel h2 { font-size:17px; margin:0 0 6px; }
+.purchase-panel h2 { font-size:21px; margin:0 0 6px; }
 .purchase-panel .panel-head { margin-bottom:15px; }
 .purchase-panel .panel-sub { margin:0; line-height:1.6; }
 .purchase-chart { height:275px; position:relative; min-width:0; margin:14px 0 6px; }
 .purchase-chart.large { height:350px; }
 .purchase-chart canvas { width:100%; height:100%; display:block; }
 .purchase-panel .table-scroll { width:100%; overflow-x:auto; }
-.purchase-panel table { font-size:12px; width:100%; border-collapse:collapse; }
+.purchase-panel table { font-size:18px; width:100%; border-collapse:collapse; }
 .purchase-panel th,.purchase-panel td { padding:11px 9px; border-bottom:1px solid var(--line); text-align:right; white-space:nowrap; }
 .purchase-panel th:first-child,.purchase-panel td:first-child { text-align:left; }
 .purchase-panel tbody th { font-weight:500; }
-.purchase-panel thead th { color:var(--muted); font-size:11px; background:var(--surface-alt); }
+.purchase-panel thead th { color:var(--muted); font-size:18px; background:var(--surface-alt); }
 .purchase-total,.purchase-selected { background:var(--soft-accent); }
 .purchase-total td,.purchase-total th { font-weight:700!important; }
-.purchase-best { display:block; font-size:10px; margin-top:3px; color:var(--orange); }
-.purchase-note { font-size:12px; color:var(--muted); line-height:1.75; margin:13px 0 0; }
-.purchase-range-key { display:block; margin:9px 0; font-size:11px; color:var(--muted); }
+.purchase-best { display:block; font-size:18px; margin-top:3px; color:var(--orange); }
+.purchase-note { font-size:18px; color:var(--muted); line-height:1.75; margin:13px 0 0; }
+.purchase-range-key { display:block; margin:9px 0; font-size:18px; color:var(--muted); }
 .purchase-filters { display:flex; flex-wrap:wrap; align-items:flex-end; gap:14px 20px; margin:8px 0 12px; }
 .purchase-filters label { flex:0 1 auto; min-width:115px; }
 .purchase-filters .purchase-check { flex-direction:row; align-items:center; min-height:39px; padding-bottom:0; }
 .purchase-check input { width:16px; height:16px; }
 .weather-summary { display:grid; grid-template-columns:repeat(3,minmax(0,1fr)); gap:18px; margin-bottom:20px; }
 .weather-summary .card { padding:20px; border:1px solid var(--line); border-radius:8px; background:var(--surface); }
-.weather-summary .value { font-size:29px; }
-.weather-summary .value small { font-size:13px; }
+.weather-summary .value { font-size:36px; }
+.weather-summary .value small { font-size:18px; }
 .purchase-config { display:grid; grid-template-columns:repeat(2,minmax(0,1fr)); gap:18px 32px; }
-.purchase-config h3 { font-size:14px; margin:4px 0 8px; }
-.purchase-config p,.purchase-context-body p,.purchase-explainer p { font-size:13px; color:var(--muted); line-height:1.8; margin:0; }
+.purchase-config h3 { font-size:18px; margin:4px 0 8px; }
+.purchase-config p,.purchase-context-body p,.purchase-explainer p { font-size:18px; color:var(--muted); line-height:1.8; margin:0; }
 .purchase-context-body { padding:12px 20px 22px; display:grid; gap:12px; }
 .purchase-context-body a { color:var(--link); text-decoration:underline; }
-.purchase-explainer { margin-top:14px; font-size:12px; }
+.purchase-explainer { margin-top:14px; font-size:18px; }
 .purchase-explainer summary { cursor:pointer; color:var(--link); padding:8px 0; }
 #demandView [hidden] { display:none!important; }
 #demandView :focus-visible { outline:3px solid var(--orange); outline-offset:3px; }
@@ -63,7 +63,7 @@
  .purchase-controls label,.purchase-filters label { width:100%; }
  .purchase-cards { gap:10px; }
  .purchase-cards .card { padding:13px 11px; }
- .purchase-cards .value { font-size:22px; }
+ .purchase-cards .value { font-size:28px; }
  .purchase-panel { padding:15px 11px; }
  .purchase-chart { height:255px; }
  .purchase-chart.large { height:290px; }

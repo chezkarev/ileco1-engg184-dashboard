@@ -168,14 +168,14 @@ const MonthlyDemand = (() => {
     $('purchaseScenarioRows').innerHTML=data.scenarioScores2026.map(r=>`<tr><th scope="row">${esc(r.Scenario)}</th><td>${num(r.MAE_MWh)}</td><td>${num(r.RMSE_MWh)}</td><td>${num(r['MAPE (%)'])}</td></tr>`).join('');
   }
   function bars(id,items,settings={}) {
-    const {c,w,h,el}=canvas(id),L=62,R=20,T=30,B=46,pw=w-L-R,ph=h-T-B;
+    const {c,w,h,el}=canvas(id),L=88,R=20,T=34,B=56,pw=w-L-R,ph=h-T-B;
     const upper=Math.max(...items.map(r=>r.value+(r.error||0)),settings.baseline||0)*1.18||1;
     const low=Math.min(0,...items.map(r=>r.value-(r.error||0)))*1.15;
     const y=v=>T+(upper-v)/(upper-low)*ph,step=pw/items.length;
-    c.font='12px Segoe UI, Arial'; c.fillStyle=chartColor('#43516a'); c.textAlign='left'; c.fillText(settings.unit||'MWh',L,14);
+    c.font='18px Segoe UI, Arial'; c.fillStyle=chartColor('#43516a'); c.textAlign='left'; c.fillText(settings.unit||'MWh',L,14);
     for(let i=0;i<=4;i++){const value=upper-(upper-low)*i/4,yy=y(value);c.strokeStyle=chartColor('#e8ecf2');c.beginPath();c.moveTo(L,yy);c.lineTo(w-R,yy);c.stroke();c.fillStyle=chartColor('#43516a');c.textAlign='right';c.fillText(num(value,settings.decimals||0),L-8,yy+4);}
     if(settings.baseline!=null){c.strokeStyle='#8b8290';c.setLineDash([4,4]);c.beginPath();c.moveTo(L,y(settings.baseline));c.lineTo(w-R,y(settings.baseline));c.stroke();c.setLineDash([]);}
-    items.forEach((r,i)=>{const x=L+step*(i+.5),width=step*.6;c.fillStyle=r.partial?'#9baebe':r.color||colors[SARIMA];c.fillRect(x-width/2,Math.min(y(0),y(r.value)),width,Math.abs(y(0)-y(r.value)));if(r.error){c.strokeStyle=colors.Actual;c.beginPath();c.moveTo(x,y(r.value-r.error));c.lineTo(x,y(r.value+r.error));c.moveTo(x-4,y(r.value-r.error));c.lineTo(x+4,y(r.value-r.error));c.moveTo(x-4,y(r.value+r.error));c.lineTo(x+4,y(r.value+r.error));c.stroke();}c.fillStyle=chartColor('#43516a');c.textAlign='center';if(items.length<10||w>650||i%2===0)c.fillText(r.label,x,h-20);if(r.partial)c.fillText('11 months',x,h-5);});
+    items.forEach((r,i)=>{const x=L+step*(i+.5),width=step*.6;c.fillStyle=r.partial?'#9baebe':r.color||colors[SARIMA];c.fillRect(x-width/2,Math.min(y(0),y(r.value)),width,Math.abs(y(0)-y(r.value)));if(r.error){c.strokeStyle=colors.Actual;c.beginPath();c.moveTo(x,y(r.value-r.error));c.lineTo(x,y(r.value+r.error));c.moveTo(x-4,y(r.value-r.error));c.lineTo(x+4,y(r.value-r.error));c.moveTo(x-4,y(r.value+r.error));c.lineTo(x+4,y(r.value+r.error));c.stroke();}c.fillStyle=chartColor('#43516a');c.textAlign='center';if(items.length<=3||w>650||i%2===0)c.fillText(w<500?({'Log-SARIMAX':'Weather','Log-Linear':'Trend','Seasonal Naive':'Naive'}[r.label]||r.label):r.label,x,h-24);if(r.partial)c.fillText('11 months',x,h-5);});
     installChartInspector(el,{count:items.length,index:px=>px<L||px>w-R?-1:Math.min(items.length-1,Math.floor((px-L)/step)),x:i=>L+step*(i+.5),content:i=>'<strong>'+esc(items[i].label)+'</strong><div>'+num(items[i].value,settings.decimals||2)+' '+esc(settings.unit||'MWh')+'</div><div>'+esc(items[i].note||'')+'</div>'});
   }
   function exportCsv() {
