@@ -10,9 +10,11 @@ th,td { padding:13px 14px; }
 .smallgrid { grid-template-columns:minmax(0,1fr); }
 .purchase-chart { height:330px; }
 .purchase-chart.large { height:410px; }
-.purchase-cards { grid-template-columns:repeat(2,minmax(0,1fr)); }
-.purchase-cards .label { min-height:0; }
+#purchaseCards { grid-template-columns:repeat(4,minmax(225px,1fr)); overflow-x:auto; align-items:stretch; padding-bottom:4px; }
+.purchase-cards .card { display:flex; flex-direction:column; }
+.purchase-cards .label { min-height:3.3em; }
 .purchase-cards .value { white-space:normal; }
+.purchase-cards .foot { margin-top:auto; padding-top:6px; }
 .purchase-tabs button { line-height:1.5; }
 .purchase-filters select { min-height:46px; }
 .purchase-config { gap:26px 32px; }
