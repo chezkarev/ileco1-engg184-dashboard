@@ -4,7 +4,7 @@ const PLATFORM_VIEWS = {
   market: { label: 'Market', title: 'Market analysis', description: 'Panay market overview' },
   calculator: { label: 'Calculator', title: 'Load-shift calculator', description: 'Load-shift calculator' },
   map: { label: 'Bus Map', title: 'Panay bus connections', description: 'Panay bus map' },
-  demand: { label: 'Demand', title: 'ILECO I · demand & outlook', description: 'ILECO I demand' },
+  demand: { label: 'Demand', title: 'ILECO I · energy purchase outlook', description: 'ILECO I energy purchases' },
   sources: { label: 'Methods', title: 'Data sources & methods', description: 'Sources & methods' },
   project: { label: 'About', title: 'About the project', description: 'About the project' }
 };
@@ -46,24 +46,15 @@ function initializeInterface() {
     main.insertBefore(page, main.querySelector('.footer'));
   }
 
-  $('demandView').insertAdjacentHTML('beforeend', '<details class="study-context"><summary>Demand study context & assumptions</summary><div id="historySidebar" class="history-sidebar"><div class="mode-label">ILECO I / planning study</div><section><h3>Annual coincident peak</h3><p><strong>History:</strong> 2000–2024<br><strong>Forecast vintage:</strong> after 2024<br><strong>Projection:</strong> 2025–2034</p></section><section><h3>Keep the scales separate</h3><p>These are annual utility peak-demand values in MW. They are not the 5-minute Visayas market requirement or bus schedules.</p></section><section><h3>Notebook results</h3><p>Saved observations, forecasts and validation outputs from your ENGG 184 notebook. Models have not been retrained in this dashboard.</p><p>Weather-based monthly factors are illustrative. Forecast curves are model projections, including 2025–2026, not subsequently verified actuals.</p></section></div></details>');
+  MonthlyDemand.bind();
 
   document.querySelectorAll('[data-view]').forEach(button => button.onclick = () => switchView(button.dataset.view));
   document.querySelectorAll('[data-demand]').forEach(button => button.onclick = () => {
     demandMode = button.dataset.demand;
     renderDemand();
   });
-  for (const id of ['demandModel', 'forecastYear', 'demandAll']) $(id).onchange = renderDemand;
   document.querySelectorAll('[data-mapzoom]').forEach(button => button.onclick = () => drawPanay(button.dataset.mapzoom));
 
-  const originalDemandRender=renderDemand;
-  renderDemand=function(){
-    originalDemandRender();
-    const cards=document.querySelectorAll('.demand-cards .card');
-    if(cards.length){setIndicator(cards[0],history.at(-1)['Coincident Peak MW'],history.at(-2)['Coincident Peak MW'],'vs. previous historical year');
-    const year=Number($('forecastYear').value),field=annualColumn($('demandModel').value),row=annual.find(r=>r.Year===year),prior=annual.find(r=>r.Year===year-1);
-    setIndicator(cards[1],row[field],prior?prior[field]:83.86,'vs. previous year · model projection');}
-  };
   setupCalculator();
   organizeCalculator();
   const marketNotes = document.createElement('details');
@@ -133,13 +124,13 @@ function navigateView(key, resetScroll = true) {
   const marketControls = key === 'market' || key === 'calculator';
   $('marketFilters').hidden = !marketControls;
   $('mobileControls').hidden = !marketControls;
-  document.querySelector('.connection').hidden = key==='map';
-  $('refresh').hidden=key==='map';
+  document.querySelector('.connection').hidden = ['map','demand'].includes(key);
+  $('refresh').hidden=['map','demand'].includes(key);
   document.querySelector('h1').textContent = PLATFORM_VIEWS[key].title;
   $('export').hidden = !['market', 'demand'].includes(key);
-  $('export').textContent = key === 'demand' ? 'Export annual forecast' : 'Export selected CSV';
-  document.querySelector('.top .badge').textContent = key === 'dashboard' ? 'Manual refresh' : key === 'calculator' ? 'Energy-only scenario' : key === 'demand' ? 'Annual study · 2024 cutoff' : key === 'map' ? 'Approximate station areas' : key === 'project' ? 'ENGG 184 · project brief' : 'Observed RTD · PHT';
-  document.querySelector('.footer').firstElementChild.textContent = key === 'demand' ? 'Source: ENGG 184 notebook · saved annual demand, forecasts and backtests' : 'Source: IEMOP RTD via Google Sheets · methods and station caveats in Sources & methods';
+  $('export').textContent = key === 'demand' ? 'Export '+(demandMode==='weather'?'weather CSV':demandMode==='performance'?'validation CSV':'forecast CSV') : 'Export selected CSV';
+  document.querySelector('.top .badge').textContent = key === 'dashboard' ? 'Manual refresh' : key === 'calculator' ? 'Energy-only scenario' : key === 'demand' ? 'Monthly purchases · MWh' : key === 'map' ? 'Approximate station areas' : key === 'project' ? 'ENGG 184 · project brief' : 'Observed RTD · PHT';
+  document.querySelector('.footer').firstElementChild.textContent = key === 'demand' ? 'Source: FINAL ENERGY PROJECT · monthly purchases, weather and validation' : 'Source: IEMOP RTD via Google Sheets · methods and station caveats in Sources & methods';
   if (marketControls) render();
   if (key === 'dashboard') renderOverview();
   if (key === 'map') {
@@ -149,11 +140,12 @@ function navigateView(key, resetScroll = true) {
   }
   if (key === 'demand') {
     renderDemand();
-    $('rangeCaption').textContent = 'Annual coincident peak · history 2000–2024 · projections 2025–2034';
+    $('rangeCaption').textContent = 'Actuals Jan 2021–Nov 2026 · weather through 19 Dec 2026 · 2027 outlook';
   }
   if (key === 'sources') $('rangeCaption').textContent = 'Data provenance, aggregation, geography and model interpretation';
   if (key === 'project') $('rangeCaption').textContent = 'Philippine electricity markets · research and utility demand planning';
   updateObservationTime();
+  document.querySelector('.footer').lastElementChild.textContent = key==='demand' ? 'Reviewed notebook snapshot · 20 Dec 2026' : 'Google Sheets · hourly sync';
   window.history.replaceState(null, '', '#' + key);
   if (resetScroll) window.scrollTo({ top: 0, behavior: 'instant' });
 }
@@ -297,7 +289,7 @@ function drawAnalyticalSeries(id, series, options = {}) {
   if (!all.length) return;
   const xmin = options.xmin ?? Math.min(...all.map(point => point.x));
   const xmax = options.xmax ?? Math.max(...all.map(point => point.x));
-  let [lo, hi] = bounds(all.map(point => point.y));
+  let [lo, hi] = bounds([...all.map(point => point.y), ...(options.bands || []).flatMap(b => b.data.flatMap(p => [p.lower,p.upper]).filter(Number.isFinite))]);
   if (options.zero) lo = 0;
   const x = value => L + (value - xmin) / (xmax - xmin || 1) * pw;
   const y = value => T + (hi - value) / (hi - lo) * ph;
@@ -328,6 +320,12 @@ function drawAnalyticalSeries(id, series, options = {}) {
     c.strokeStyle=chartColor('#c8bca8'); c.setLineDash([3, 4]); c.beginPath();
     c.moveTo(x(options.boundary), T); c.lineTo(x(options.boundary), h - B); c.stroke(); c.setLineDash([]);
   }
+  for (const band of options.bands || []) {
+    const points = band.data.filter(p => Number.isFinite(p.lower) && Number.isFinite(p.upper));
+    if (!points.length) continue; c.save(); c.globalAlpha=.1; c.fillStyle=band.color; c.beginPath();
+    points.forEach((p,i) => i ? c.lineTo(x(p.x),y(p.upper)) : c.moveTo(x(p.x),y(p.upper)));
+    points.slice().reverse().forEach(p => c.lineTo(x(p.x),y(p.lower))); c.closePath(); c.fill(); c.restore();
+  }
   for (const item of series) {
     c.strokeStyle=chartColor(item.color); c.lineWidth = item.name === 'Actual' ? 2.4 : 1.8;
     c.setLineDash(item.dashed ? [6, 4] : []); c.beginPath();
@@ -353,7 +351,7 @@ function drawAnalyticalSeries(id, series, options = {}) {
     content: index => {
       const value = xs[index].x;
       const items = series.map(item => ({ item, point: item.data.find(point => point.x === value) })).filter(pair => pair.point);
-      return '<strong>' + escapeChartText(options.formatTooltip ? options.formatTooltip(value) : options.formatX ? options.formatX(value) : value) + '</strong>' + chartRows(items.map(pair => ({ color: pair.item.color, label: pair.item.name, value: num(pair.point.y) + ' ' + (options.unit || 'MW') })));
+      return '<strong>' + escapeChartText(options.formatTooltip ? options.formatTooltip(value) : options.formatX ? options.formatX(value) : value) + '</strong>' + chartRows(items.map(pair => ({ color: pair.item.color, label: pair.item.name, value: num(pair.point.y) + ' ' + (options.unit || 'MW') + (Number.isFinite(pair.point.lower) ? ' · range ' + num(pair.point.lower) + '–' + num(pair.point.upper) : '') })));
     }
   });
 }

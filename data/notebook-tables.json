@@ -1,0 +1,1852 @@
+{
+  "validationByYear": [
+    {
+      "Scenario": "actual",
+      "Forecast Year": 2023,
+      "Model": "Seasonal Naive",
+      "MAE": 1559.31,
+      "RMSE": 1964.98,
+      "MAPE (%)": 4.42
+    },
+    {
+      "Scenario": "actual",
+      "Forecast Year": 2023,
+      "Model": "Log-Linear Trend",
+      "MAE": 1724.3,
+      "RMSE": 2007.11,
+      "MAPE (%)": 4.96
+    },
+    {
+      "Scenario": "actual",
+      "Forecast Year": 2023,
+      "Model": "Log-SARIMA Weather",
+      "MAE": 3862.45,
+      "RMSE": 5015.39,
+      "MAPE (%)": 11.25
+    },
+    {
+      "Scenario": "actual",
+      "Forecast Year": 2024,
+      "Model": "Log-Linear Trend",
+      "MAE": 2084.93,
+      "RMSE": 2854.97,
+      "MAPE (%)": 5.03
+    },
+    {
+      "Scenario": "actual",
+      "Forecast Year": 2024,
+      "Model": "Log-SARIMA Weather",
+      "MAE": 2740.77,
+      "RMSE": 3510.84,
+      "MAPE (%)": 6.72
+    },
+    {
+      "Scenario": "actual",
+      "Forecast Year": 2024,
+      "Model": "Seasonal Naive",
+      "MAE": 4514.2,
+      "RMSE": 5041.8,
+      "MAPE (%)": 11.16
+    },
+    {
+      "Scenario": "actual",
+      "Forecast Year": 2025,
+      "Model": "Log-SARIMA Weather",
+      "MAE": 1429.96,
+      "RMSE": 1806.29,
+      "MAPE (%)": 3.49
+    },
+    {
+      "Scenario": "actual",
+      "Forecast Year": 2025,
+      "Model": "Seasonal Naive",
+      "MAE": 1670.95,
+      "RMSE": 2091.13,
+      "MAPE (%)": 4.09
+    },
+    {
+      "Scenario": "actual",
+      "Forecast Year": 2025,
+      "Model": "Log-Linear Trend",
+      "MAE": 1898.63,
+      "RMSE": 2104.38,
+      "MAPE (%)": 4.66
+    },
+    {
+      "Scenario": "climatology",
+      "Forecast Year": 2023,
+      "Model": "Seasonal Naive",
+      "MAE": 1559.31,
+      "RMSE": 1964.98,
+      "MAPE (%)": 4.42
+    },
+    {
+      "Scenario": "climatology",
+      "Forecast Year": 2023,
+      "Model": "Log-Linear Trend",
+      "MAE": 1724.3,
+      "RMSE": 2007.11,
+      "MAPE (%)": 4.96
+    },
+    {
+      "Scenario": "climatology",
+      "Forecast Year": 2023,
+      "Model": "Log-SARIMA Weather",
+      "MAE": 2444.91,
+      "RMSE": 2719.71,
+      "MAPE (%)": 6.97
+    },
+    {
+      "Scenario": "climatology",
+      "Forecast Year": 2024,
+      "Model": "Log-SARIMA Weather",
+      "MAE": 1755.65,
+      "RMSE": 2234.82,
+      "MAPE (%)": 4.29
+    },
+    {
+      "Scenario": "climatology",
+      "Forecast Year": 2024,
+      "Model": "Log-Linear Trend",
+      "MAE": 2084.93,
+      "RMSE": 2854.97,
+      "MAPE (%)": 5.03
+    },
+    {
+      "Scenario": "climatology",
+      "Forecast Year": 2024,
+      "Model": "Seasonal Naive",
+      "MAE": 4514.2,
+      "RMSE": 5041.8,
+      "MAPE (%)": 11.16
+    },
+    {
+      "Scenario": "climatology",
+      "Forecast Year": 2025,
+      "Model": "Log-SARIMA Weather",
+      "MAE": 1435.12,
+      "RMSE": 1883.21,
+      "MAPE (%)": 3.47
+    },
+    {
+      "Scenario": "climatology",
+      "Forecast Year": 2025,
+      "Model": "Seasonal Naive",
+      "MAE": 1670.95,
+      "RMSE": 2091.13,
+      "MAPE (%)": 4.09
+    },
+    {
+      "Scenario": "climatology",
+      "Forecast Year": 2025,
+      "Model": "Log-Linear Trend",
+      "MAE": 1898.63,
+      "RMSE": 2104.38,
+      "MAPE (%)": 4.66
+    }
+  ],
+  "validationAverage": [
+    {
+      "Model": "Log-SARIMA Weather",
+      "MAE": 1878.56,
+      "RMSE": 2279.25,
+      "MAPE (%)": 4.91
+    },
+    {
+      "Model": "Log-Linear Trend",
+      "MAE": 1902.62,
+      "RMSE": 2322.16,
+      "MAPE (%)": 4.89
+    },
+    {
+      "Model": "Seasonal Naive",
+      "MAE": 2581.49,
+      "RMSE": 3032.64,
+      "MAPE (%)": 6.56
+    }
+  ],
+  "evaluation": [
+    {
+      "Year": 2024,
+      "Model": "Log-Linear Trend",
+      "Observed Months": 12.0,
+      "MAE_MWh": 2084.93,
+      "RMSE_MWh": 2854.97,
+      "MAPE (%)": 5.03
+    },
+    {
+      "Year": 2024,
+      "Model": "Log-SARIMA Weather",
+      "Observed Months": 12.0,
+      "MAE_MWh": 1755.65,
+      "RMSE_MWh": 2234.82,
+      "MAPE (%)": 4.29
+    },
+    {
+      "Year": 2025,
+      "Model": "Log-Linear Trend",
+      "Observed Months": 12.0,
+      "MAE_MWh": 1898.63,
+      "RMSE_MWh": 2104.38,
+      "MAPE (%)": 4.66
+    },
+    {
+      "Year": 2025,
+      "Model": "Log-SARIMA Weather",
+      "Observed Months": 12.0,
+      "MAE_MWh": 1435.12,
+      "RMSE_MWh": 1883.21,
+      "MAPE (%)": 3.47
+    },
+    {
+      "Year": 2026,
+      "Model": "Log-Linear Trend",
+      "Observed Months": 11.0,
+      "MAE_MWh": 2013.41,
+      "RMSE_MWh": 2431.49,
+      "MAPE (%)": 4.91
+    },
+    {
+      "Year": 2026,
+      "Model": "Log-SARIMA Weather",
+      "Observed Months": 11.0,
+      "MAE_MWh": 1146.11,
+      "RMSE_MWh": 1352.45,
+      "MAPE (%)": 2.69
+    },
+    {
+      "Year": 2027,
+      "Model": "Log-Linear Trend",
+      "Observed Months": 0.0,
+      "MAE_MWh": null,
+      "RMSE_MWh": null,
+      "MAPE (%)": null
+    },
+    {
+      "Year": 2027,
+      "Model": "Log-SARIMA Weather",
+      "Observed Months": 0.0,
+      "MAE_MWh": null,
+      "RMSE_MWh": null,
+      "MAPE (%)": null
+    }
+  ],
+  "forecasts": [
+    {
+      "Year": 2024,
+      "Date": "2024-01-01",
+      "Model": "Log-SARIMA Weather",
+      "Forecast_MWh": 35074.7,
+      "Lower_95_MWh": 30512.23,
+      "Upper_95_MWh": 38098.38,
+      "Actual_MWh": 37679.94,
+      "Scenario": "climatology"
+    },
+    {
+      "Year": 2024,
+      "Date": "2024-02-01",
+      "Model": "Log-SARIMA Weather",
+      "Forecast_MWh": 34987.97,
+      "Lower_95_MWh": 30425.5,
+      "Upper_95_MWh": 38011.65,
+      "Actual_MWh": 36474.07,
+      "Scenario": "climatology"
+    },
+    {
+      "Year": 2024,
+      "Date": "2024-03-01",
+      "Model": "Log-SARIMA Weather",
+      "Forecast_MWh": 35956.79,
+      "Lower_95_MWh": 31394.32,
+      "Upper_95_MWh": 38980.47,
+      "Actual_MWh": 35514.74,
+      "Scenario": "climatology"
+    },
+    {
+      "Year": 2024,
+      "Date": "2024-04-01",
+      "Model": "Log-SARIMA Weather",
+      "Forecast_MWh": 35358.71,
+      "Lower_95_MWh": 30796.24,
+      "Upper_95_MWh": 38382.39,
+      "Actual_MWh": 36416.71,
+      "Scenario": "climatology"
+    },
+    {
+      "Year": 2024,
+      "Date": "2024-05-01",
+      "Model": "Log-SARIMA Weather",
+      "Forecast_MWh": 42824.94,
+      "Lower_95_MWh": 38262.47,
+      "Upper_95_MWh": 45848.62,
+      "Actual_MWh": 45563.79,
+      "Scenario": "climatology"
+    },
+    {
+      "Year": 2024,
+      "Date": "2024-06-01",
+      "Model": "Log-SARIMA Weather",
+      "Forecast_MWh": 42378.29,
+      "Lower_95_MWh": 37815.82,
+      "Upper_95_MWh": 45401.98,
+      "Actual_MWh": 47395.84,
+      "Scenario": "climatology"
+    },
+    {
+      "Year": 2024,
+      "Date": "2024-07-01",
+      "Model": "Log-SARIMA Weather",
+      "Forecast_MWh": 42804.43,
+      "Lower_95_MWh": 38241.96,
+      "Upper_95_MWh": 45828.11,
+      "Actual_MWh": 41347.75,
+      "Scenario": "climatology"
+    },
+    {
+      "Year": 2024,
+      "Date": "2024-08-01",
+      "Model": "Log-SARIMA Weather",
+      "Forecast_MWh": 38833.76,
+      "Lower_95_MWh": 34271.29,
+      "Upper_95_MWh": 41857.45,
+      "Actual_MWh": 38160.51,
+      "Scenario": "climatology"
+    },
+    {
+      "Year": 2024,
+      "Date": "2024-09-01",
+      "Model": "Log-SARIMA Weather",
+      "Forecast_MWh": 40581.87,
+      "Lower_95_MWh": 36019.4,
+      "Upper_95_MWh": 43605.55,
+      "Actual_MWh": 40737.45,
+      "Scenario": "climatology"
+    },
+    {
+      "Year": 2024,
+      "Date": "2024-10-01",
+      "Model": "Log-SARIMA Weather",
+      "Forecast_MWh": 41953.08,
+      "Lower_95_MWh": 37390.61,
+      "Upper_95_MWh": 44976.77,
+      "Actual_MWh": 38422.18,
+      "Scenario": "climatology"
+    },
+    {
+      "Year": 2024,
+      "Date": "2024-11-01",
+      "Model": "Log-SARIMA Weather",
+      "Forecast_MWh": 39316.72,
+      "Lower_95_MWh": 34754.25,
+      "Upper_95_MWh": 42340.4,
+      "Actual_MWh": 38181.7,
+      "Scenario": "climatology"
+    },
+    {
+      "Year": 2024,
+      "Date": "2024-12-01",
+      "Model": "Log-SARIMA Weather",
+      "Forecast_MWh": 40537.08,
+      "Lower_95_MWh": 35974.61,
+      "Upper_95_MWh": 43560.76,
+      "Actual_MWh": 39768.54,
+      "Scenario": "climatology"
+    },
+    {
+      "Year": 2024,
+      "Date": "2024-01-01",
+      "Model": "Log-Linear Trend",
+      "Forecast_MWh": 34658.18,
+      "Lower_95_MWh": 31029.97,
+      "Upper_95_MWh": 40062.7,
+      "Actual_MWh": 37679.94,
+      "Scenario": "climatology"
+    },
+    {
+      "Year": 2024,
+      "Date": "2024-02-01",
+      "Model": "Log-Linear Trend",
+      "Forecast_MWh": 34137.93,
+      "Lower_95_MWh": 30509.72,
+      "Upper_95_MWh": 39542.45,
+      "Actual_MWh": 36474.07,
+      "Scenario": "climatology"
+    },
+    {
+      "Year": 2024,
+      "Date": "2024-03-01",
+      "Model": "Log-Linear Trend",
+      "Forecast_MWh": 34747.33,
+      "Lower_95_MWh": 31119.13,
+      "Upper_95_MWh": 40151.85,
+      "Actual_MWh": 35514.74,
+      "Scenario": "climatology"
+    },
+    {
+      "Year": 2024,
+      "Date": "2024-04-01",
+      "Model": "Log-Linear Trend",
+      "Forecast_MWh": 33918.91,
+      "Lower_95_MWh": 30290.71,
+      "Upper_95_MWh": 39323.43,
+      "Actual_MWh": 36416.71,
+      "Scenario": "climatology"
+    },
+    {
+      "Year": 2024,
+      "Date": "2024-05-01",
+      "Model": "Log-Linear Trend",
+      "Forecast_MWh": 40347.54,
+      "Lower_95_MWh": 36719.33,
+      "Upper_95_MWh": 45752.06,
+      "Actual_MWh": 45563.79,
+      "Scenario": "climatology"
+    },
+    {
+      "Year": 2024,
+      "Date": "2024-06-01",
+      "Model": "Log-Linear Trend",
+      "Forecast_MWh": 40673.43,
+      "Lower_95_MWh": 37045.23,
+      "Upper_95_MWh": 46077.95,
+      "Actual_MWh": 47395.84,
+      "Scenario": "climatology"
+    },
+    {
+      "Year": 2024,
+      "Date": "2024-07-01",
+      "Model": "Log-Linear Trend",
+      "Forecast_MWh": 40665.48,
+      "Lower_95_MWh": 37037.28,
+      "Upper_95_MWh": 46070.0,
+      "Actual_MWh": 41347.75,
+      "Scenario": "climatology"
+    },
+    {
+      "Year": 2024,
+      "Date": "2024-08-01",
+      "Model": "Log-Linear Trend",
+      "Forecast_MWh": 37542.73,
+      "Lower_95_MWh": 33914.53,
+      "Upper_95_MWh": 42947.25,
+      "Actual_MWh": 38160.51,
+      "Scenario": "climatology"
+    },
+    {
+      "Year": 2024,
+      "Date": "2024-09-01",
+      "Model": "Log-Linear Trend",
+      "Forecast_MWh": 39452.9,
+      "Lower_95_MWh": 35824.7,
+      "Upper_95_MWh": 44857.42,
+      "Actual_MWh": 40737.45,
+      "Scenario": "climatology"
+    },
+    {
+      "Year": 2024,
+      "Date": "2024-10-01",
+      "Model": "Log-Linear Trend",
+      "Forecast_MWh": 39462.58,
+      "Lower_95_MWh": 35834.38,
+      "Upper_95_MWh": 44867.1,
+      "Actual_MWh": 38422.18,
+      "Scenario": "climatology"
+    },
+    {
+      "Year": 2024,
+      "Date": "2024-11-01",
+      "Model": "Log-Linear Trend",
+      "Forecast_MWh": 37581.6,
+      "Lower_95_MWh": 33953.39,
+      "Upper_95_MWh": 42986.12,
+      "Actual_MWh": 38181.7,
+      "Scenario": "climatology"
+    },
+    {
+      "Year": 2024,
+      "Date": "2024-12-01",
+      "Model": "Log-Linear Trend",
+      "Forecast_MWh": 39536.22,
+      "Lower_95_MWh": 35908.02,
+      "Upper_95_MWh": 44940.74,
+      "Actual_MWh": 39768.54,
+      "Scenario": "climatology"
+    },
+    {
+      "Year": 2025,
+      "Date": "2025-01-01",
+      "Model": "Log-SARIMA Weather",
+      "Forecast_MWh": 39312.57,
+      "Lower_95_MWh": 34750.1,
+      "Upper_95_MWh": 42336.25,
+      "Actual_MWh": 38615.4,
+      "Scenario": "climatology"
+    },
+    {
+      "Year": 2025,
+      "Date": "2025-02-01",
+      "Model": "Log-SARIMA Weather",
+      "Forecast_MWh": 38435.24,
+      "Lower_95_MWh": 33872.77,
+      "Upper_95_MWh": 41458.92,
+      "Actual_MWh": 39488.17,
+      "Scenario": "climatology"
+    },
+    {
+      "Year": 2025,
+      "Date": "2025-03-01",
+      "Model": "Log-SARIMA Weather",
+      "Forecast_MWh": 37913.93,
+      "Lower_95_MWh": 33351.46,
+      "Upper_95_MWh": 40937.61,
+      "Actual_MWh": 39345.24,
+      "Scenario": "climatology"
+    },
+    {
+      "Year": 2025,
+      "Date": "2025-04-01",
+      "Model": "Log-SARIMA Weather",
+      "Forecast_MWh": 37365.37,
+      "Lower_95_MWh": 32802.9,
+      "Upper_95_MWh": 40389.05,
+      "Actual_MWh": 36437.02,
+      "Scenario": "climatology"
+    },
+    {
+      "Year": 2025,
+      "Date": "2025-05-01",
+      "Model": "Log-SARIMA Weather",
+      "Forecast_MWh": 47041.3,
+      "Lower_95_MWh": 42478.83,
+      "Upper_95_MWh": 50064.98,
+      "Actual_MWh": 45096.06,
+      "Scenario": "climatology"
+    },
+    {
+      "Year": 2025,
+      "Date": "2025-06-01",
+      "Model": "Log-SARIMA Weather",
+      "Forecast_MWh": 48703.58,
+      "Lower_95_MWh": 44141.11,
+      "Upper_95_MWh": 51727.26,
+      "Actual_MWh": 43692.07,
+      "Scenario": "climatology"
+    },
+    {
+      "Year": 2025,
+      "Date": "2025-07-01",
+      "Model": "Log-SARIMA Weather",
+      "Forecast_MWh": 43188.24,
+      "Lower_95_MWh": 38625.77,
+      "Upper_95_MWh": 46211.92,
+      "Actual_MWh": 42944.97,
+      "Scenario": "climatology"
+    },
+    {
+      "Year": 2025,
+      "Date": "2025-08-01",
+      "Model": "Log-SARIMA Weather",
+      "Forecast_MWh": 40250.31,
+      "Lower_95_MWh": 35687.84,
+      "Upper_95_MWh": 43273.99,
+      "Actual_MWh": 39441.42,
+      "Scenario": "climatology"
+    },
+    {
+      "Year": 2025,
+      "Date": "2025-09-01",
+      "Model": "Log-SARIMA Weather",
+      "Forecast_MWh": 42909.3,
+      "Lower_95_MWh": 38346.83,
+      "Upper_95_MWh": 45932.98,
+      "Actual_MWh": 41442.07,
+      "Scenario": "climatology"
+    },
+    {
+      "Year": 2025,
+      "Date": "2025-10-01",
+      "Model": "Log-SARIMA Weather",
+      "Forecast_MWh": 40791.71,
+      "Lower_95_MWh": 36229.24,
+      "Upper_95_MWh": 43815.39,
+      "Actual_MWh": 41029.09,
+      "Scenario": "climatology"
+    },
+    {
+      "Year": 2025,
+      "Date": "2025-11-01",
+      "Model": "Log-SARIMA Weather",
+      "Forecast_MWh": 40910.75,
+      "Lower_95_MWh": 36348.28,
+      "Upper_95_MWh": 43934.43,
+      "Actual_MWh": 39689.76,
+      "Scenario": "climatology"
+    },
+    {
+      "Year": 2025,
+      "Date": "2025-12-01",
+      "Model": "Log-SARIMA Weather",
+      "Forecast_MWh": 42327.5,
+      "Lower_95_MWh": 37765.03,
+      "Upper_95_MWh": 45351.18,
+      "Actual_MWh": 40150.31,
+      "Scenario": "climatology"
+    },
+    {
+      "Year": 2025,
+      "Date": "2025-01-01",
+      "Model": "Log-Linear Trend",
+      "Forecast_MWh": 39111.51,
+      "Lower_95_MWh": 35483.3,
+      "Upper_95_MWh": 44516.03,
+      "Actual_MWh": 38615.4,
+      "Scenario": "climatology"
+    },
+    {
+      "Year": 2025,
+      "Date": "2025-02-01",
+      "Model": "Log-Linear Trend",
+      "Forecast_MWh": 38357.18,
+      "Lower_95_MWh": 34728.97,
+      "Upper_95_MWh": 43761.7,
+      "Actual_MWh": 39488.17,
+      "Scenario": "climatology"
+    },
+    {
+      "Year": 2025,
+      "Date": "2025-03-01",
+      "Model": "Log-Linear Trend",
+      "Forecast_MWh": 38611.43,
+      "Lower_95_MWh": 34983.23,
+      "Upper_95_MWh": 44015.95,
+      "Actual_MWh": 39345.24,
+      "Scenario": "climatology"
+    },
+    {
+      "Year": 2025,
+      "Date": "2025-04-01",
+      "Model": "Log-Linear Trend",
+      "Forecast_MWh": 38157.45,
+      "Lower_95_MWh": 34529.24,
+      "Upper_95_MWh": 43561.97,
+      "Actual_MWh": 36437.02,
+      "Scenario": "climatology"
+    },
+    {
+      "Year": 2025,
+      "Date": "2025-05-01",
+      "Model": "Log-Linear Trend",
+      "Forecast_MWh": 45966.39,
+      "Lower_95_MWh": 42338.19,
+      "Upper_95_MWh": 51370.91,
+      "Actual_MWh": 45096.06,
+      "Scenario": "climatology"
+    },
+    {
+      "Year": 2025,
+      "Date": "2025-06-01",
+      "Model": "Log-Linear Trend",
+      "Forecast_MWh": 46702.58,
+      "Lower_95_MWh": 43074.38,
+      "Upper_95_MWh": 52107.1,
+      "Actual_MWh": 43692.07,
+      "Scenario": "climatology"
+    },
+    {
+      "Year": 2025,
+      "Date": "2025-07-01",
+      "Model": "Log-Linear Trend",
+      "Forecast_MWh": 45128.94,
+      "Lower_95_MWh": 41500.73,
+      "Upper_95_MWh": 50533.46,
+      "Actual_MWh": 42944.97,
+      "Scenario": "climatology"
+    },
+    {
+      "Year": 2025,
+      "Date": "2025-08-01",
+      "Model": "Log-Linear Trend",
+      "Forecast_MWh": 41660.13,
+      "Lower_95_MWh": 38031.93,
+      "Upper_95_MWh": 47064.65,
+      "Actual_MWh": 39441.42,
+      "Scenario": "climatology"
+    },
+    {
+      "Year": 2025,
+      "Date": "2025-09-01",
+      "Model": "Log-Linear Trend",
+      "Forecast_MWh": 43952.17,
+      "Lower_95_MWh": 40323.97,
+      "Upper_95_MWh": 49356.7,
+      "Actual_MWh": 41442.07,
+      "Scenario": "climatology"
+    },
+    {
+      "Year": 2025,
+      "Date": "2025-10-01",
+      "Model": "Log-Linear Trend",
+      "Forecast_MWh": 43321.89,
+      "Lower_95_MWh": 39693.68,
+      "Upper_95_MWh": 48726.41,
+      "Actual_MWh": 41029.09,
+      "Scenario": "climatology"
+    },
+    {
+      "Year": 2025,
+      "Date": "2025-11-01",
+      "Model": "Log-Linear Trend",
+      "Forecast_MWh": 41698.26,
+      "Lower_95_MWh": 38070.06,
+      "Upper_95_MWh": 47102.78,
+      "Actual_MWh": 39689.76,
+      "Scenario": "climatology"
+    },
+    {
+      "Year": 2025,
+      "Date": "2025-12-01",
+      "Model": "Log-Linear Trend",
+      "Forecast_MWh": 43757.65,
+      "Lower_95_MWh": 40129.44,
+      "Upper_95_MWh": 49162.17,
+      "Actual_MWh": 40150.31,
+      "Scenario": "climatology"
+    },
+    {
+      "Year": 2026,
+      "Date": "2026-01-01",
+      "Model": "Log-SARIMA Weather",
+      "Forecast_MWh": 38656.74,
+      "Lower_95_MWh": 34094.27,
+      "Upper_95_MWh": 41680.42,
+      "Actual_MWh": 40778.46,
+      "Scenario": "actual"
+    },
+    {
+      "Year": 2026,
+      "Date": "2026-02-01",
+      "Model": "Log-SARIMA Weather",
+      "Forecast_MWh": 40547.53,
+      "Lower_95_MWh": 35985.06,
+      "Upper_95_MWh": 43571.22,
+      "Actual_MWh": 40532.87,
+      "Scenario": "actual"
+    },
+    {
+      "Year": 2026,
+      "Date": "2026-03-01",
+      "Model": "Log-SARIMA Weather",
+      "Forecast_MWh": 37729.47,
+      "Lower_95_MWh": 33167.0,
+      "Upper_95_MWh": 40753.15,
+      "Actual_MWh": 38431.3,
+      "Scenario": "actual"
+    },
+    {
+      "Year": 2026,
+      "Date": "2026-04-01",
+      "Model": "Log-SARIMA Weather",
+      "Forecast_MWh": 36546.82,
+      "Lower_95_MWh": 31984.35,
+      "Upper_95_MWh": 39570.5,
+      "Actual_MWh": 35911.39,
+      "Scenario": "actual"
+    },
+    {
+      "Year": 2026,
+      "Date": "2026-05-01",
+      "Model": "Log-SARIMA Weather",
+      "Forecast_MWh": 47743.27,
+      "Lower_95_MWh": 43180.8,
+      "Upper_95_MWh": 50766.95,
+      "Actual_MWh": 44973.47,
+      "Scenario": "actual"
+    },
+    {
+      "Year": 2026,
+      "Date": "2026-06-01",
+      "Model": "Log-SARIMA Weather",
+      "Forecast_MWh": 47897.72,
+      "Lower_95_MWh": 43335.25,
+      "Upper_95_MWh": 50921.4,
+      "Actual_MWh": 48823.62,
+      "Scenario": "actual"
+    },
+    {
+      "Year": 2026,
+      "Date": "2026-07-01",
+      "Model": "Log-SARIMA Weather",
+      "Forecast_MWh": 44405.36,
+      "Lower_95_MWh": 39842.89,
+      "Upper_95_MWh": 47429.05,
+      "Actual_MWh": 45715.88,
+      "Scenario": "actual"
+    },
+    {
+      "Year": 2026,
+      "Date": "2026-08-01",
+      "Model": "Log-SARIMA Weather",
+      "Forecast_MWh": 43140.29,
+      "Lower_95_MWh": 38577.82,
+      "Upper_95_MWh": 46163.97,
+      "Actual_MWh": 42136.68,
+      "Scenario": "actual"
+    },
+    {
+      "Year": 2026,
+      "Date": "2026-09-01",
+      "Model": "Log-SARIMA Weather",
+      "Forecast_MWh": 43520.08,
+      "Lower_95_MWh": 38957.61,
+      "Upper_95_MWh": 46543.76,
+      "Actual_MWh": 42777.76,
+      "Scenario": "actual"
+    },
+    {
+      "Year": 2026,
+      "Date": "2026-10-01",
+      "Model": "Log-SARIMA Weather",
+      "Forecast_MWh": 43077.31,
+      "Lower_95_MWh": 38514.84,
+      "Upper_95_MWh": 46101.0,
+      "Actual_MWh": 41684.39,
+      "Scenario": "actual"
+    },
+    {
+      "Year": 2026,
+      "Date": "2026-11-01",
+      "Model": "Log-SARIMA Weather",
+      "Forecast_MWh": 41180.22,
+      "Lower_95_MWh": 36617.75,
+      "Upper_95_MWh": 44203.91,
+      "Actual_MWh": 42168.7,
+      "Scenario": "actual"
+    },
+    {
+      "Year": 2026,
+      "Date": "2026-12-01",
+      "Model": "Log-SARIMA Weather",
+      "Forecast_MWh": 41743.53,
+      "Lower_95_MWh": 37181.06,
+      "Upper_95_MWh": 44767.22,
+      "Actual_MWh": null,
+      "Scenario": "actual"
+    },
+    {
+      "Year": 2026,
+      "Date": "2026-01-01",
+      "Model": "Log-Linear Trend",
+      "Forecast_MWh": 41252.79,
+      "Lower_95_MWh": 37624.58,
+      "Upper_95_MWh": 46657.31,
+      "Actual_MWh": 40778.46,
+      "Scenario": "actual"
+    },
+    {
+      "Year": 2026,
+      "Date": "2026-02-01",
+      "Model": "Log-Linear Trend",
+      "Forecast_MWh": 40797.0,
+      "Lower_95_MWh": 37168.8,
+      "Upper_95_MWh": 46201.52,
+      "Actual_MWh": 40532.87,
+      "Scenario": "actual"
+    },
+    {
+      "Year": 2026,
+      "Date": "2026-03-01",
+      "Model": "Log-Linear Trend",
+      "Forecast_MWh": 40983.47,
+      "Lower_95_MWh": 37355.27,
+      "Upper_95_MWh": 46387.99,
+      "Actual_MWh": 38431.3,
+      "Scenario": "actual"
+    },
+    {
+      "Year": 2026,
+      "Date": "2026-04-01",
+      "Model": "Log-Linear Trend",
+      "Forecast_MWh": 39978.78,
+      "Lower_95_MWh": 36350.58,
+      "Upper_95_MWh": 45383.3,
+      "Actual_MWh": 35911.39,
+      "Scenario": "actual"
+    },
+    {
+      "Year": 2026,
+      "Date": "2026-05-01",
+      "Model": "Log-Linear Trend",
+      "Forecast_MWh": 48421.43,
+      "Lower_95_MWh": 44793.23,
+      "Upper_95_MWh": 53825.95,
+      "Actual_MWh": 44973.47,
+      "Scenario": "actual"
+    },
+    {
+      "Year": 2026,
+      "Date": "2026-06-01",
+      "Model": "Log-Linear Trend",
+      "Forecast_MWh": 48731.61,
+      "Lower_95_MWh": 45103.41,
+      "Upper_95_MWh": 54136.13,
+      "Actual_MWh": 48823.62,
+      "Scenario": "actual"
+    },
+    {
+      "Year": 2026,
+      "Date": "2026-07-01",
+      "Model": "Log-Linear Trend",
+      "Forecast_MWh": 47250.25,
+      "Lower_95_MWh": 43622.04,
+      "Upper_95_MWh": 52654.77,
+      "Actual_MWh": 45715.88,
+      "Scenario": "actual"
+    },
+    {
+      "Year": 2026,
+      "Date": "2026-08-01",
+      "Model": "Log-Linear Trend",
+      "Forecast_MWh": 43573.71,
+      "Lower_95_MWh": 39945.51,
+      "Upper_95_MWh": 48978.23,
+      "Actual_MWh": 42136.68,
+      "Scenario": "actual"
+    },
+    {
+      "Year": 2026,
+      "Date": "2026-09-01",
+      "Model": "Log-Linear Trend",
+      "Forecast_MWh": 45933.56,
+      "Lower_95_MWh": 42305.36,
+      "Upper_95_MWh": 51338.08,
+      "Actual_MWh": 42777.76,
+      "Scenario": "actual"
+    },
+    {
+      "Year": 2026,
+      "Date": "2026-10-01",
+      "Model": "Log-Linear Trend",
+      "Forecast_MWh": 45314.98,
+      "Lower_95_MWh": 41686.78,
+      "Upper_95_MWh": 50719.5,
+      "Actual_MWh": 41684.39,
+      "Scenario": "actual"
+    },
+    {
+      "Year": 2026,
+      "Date": "2026-11-01",
+      "Model": "Log-Linear Trend",
+      "Forecast_MWh": 43660.39,
+      "Lower_95_MWh": 40032.18,
+      "Upper_95_MWh": 49064.91,
+      "Actual_MWh": 42168.7,
+      "Scenario": "actual"
+    },
+    {
+      "Year": 2026,
+      "Date": "2026-12-01",
+      "Model": "Log-Linear Trend",
+      "Forecast_MWh": 45481.89,
+      "Lower_95_MWh": 41853.68,
+      "Upper_95_MWh": 50886.41,
+      "Actual_MWh": null,
+      "Scenario": "actual"
+    },
+    {
+      "Year": 2027,
+      "Date": "2027-01-01",
+      "Model": "Log-SARIMA Weather",
+      "Forecast_MWh": 44360.65,
+      "Lower_95_MWh": 39798.18,
+      "Upper_95_MWh": 47384.33,
+      "Actual_MWh": null,
+      "Scenario": "climatology"
+    },
+    {
+      "Year": 2027,
+      "Date": "2027-02-01",
+      "Model": "Log-SARIMA Weather",
+      "Forecast_MWh": 43621.19,
+      "Lower_95_MWh": 39058.72,
+      "Upper_95_MWh": 46644.87,
+      "Actual_MWh": null,
+      "Scenario": "climatology"
+    },
+    {
+      "Year": 2027,
+      "Date": "2027-03-01",
+      "Model": "Log-SARIMA Weather",
+      "Forecast_MWh": 40668.17,
+      "Lower_95_MWh": 36105.7,
+      "Upper_95_MWh": 43691.85,
+      "Actual_MWh": null,
+      "Scenario": "climatology"
+    },
+    {
+      "Year": 2027,
+      "Date": "2027-04-01",
+      "Model": "Log-SARIMA Weather",
+      "Forecast_MWh": 41762.06,
+      "Lower_95_MWh": 37199.59,
+      "Upper_95_MWh": 44785.75,
+      "Actual_MWh": null,
+      "Scenario": "climatology"
+    },
+    {
+      "Year": 2027,
+      "Date": "2027-05-01",
+      "Model": "Log-SARIMA Weather",
+      "Forecast_MWh": 39340.13,
+      "Lower_95_MWh": 34777.65,
+      "Upper_95_MWh": 42363.81,
+      "Actual_MWh": null,
+      "Scenario": "climatology"
+    },
+    {
+      "Year": 2027,
+      "Date": "2027-06-01",
+      "Model": "Log-SARIMA Weather",
+      "Forecast_MWh": 49019.37,
+      "Lower_95_MWh": 44456.9,
+      "Upper_95_MWh": 52043.06,
+      "Actual_MWh": null,
+      "Scenario": "climatology"
+    },
+    {
+      "Year": 2027,
+      "Date": "2027-07-01",
+      "Model": "Log-SARIMA Weather",
+      "Forecast_MWh": 49802.58,
+      "Lower_95_MWh": 45240.11,
+      "Upper_95_MWh": 52826.26,
+      "Actual_MWh": null,
+      "Scenario": "climatology"
+    },
+    {
+      "Year": 2027,
+      "Date": "2027-08-01",
+      "Model": "Log-SARIMA Weather",
+      "Forecast_MWh": 46839.39,
+      "Lower_95_MWh": 42276.92,
+      "Upper_95_MWh": 49863.08,
+      "Actual_MWh": null,
+      "Scenario": "climatology"
+    },
+    {
+      "Year": 2027,
+      "Date": "2027-09-01",
+      "Model": "Log-SARIMA Weather",
+      "Forecast_MWh": 44780.87,
+      "Lower_95_MWh": 40218.4,
+      "Upper_95_MWh": 47804.55,
+      "Actual_MWh": null,
+      "Scenario": "climatology"
+    },
+    {
+      "Year": 2027,
+      "Date": "2027-10-01",
+      "Model": "Log-SARIMA Weather",
+      "Forecast_MWh": 44788.04,
+      "Lower_95_MWh": 40225.57,
+      "Upper_95_MWh": 47811.72,
+      "Actual_MWh": null,
+      "Scenario": "climatology"
+    },
+    {
+      "Year": 2027,
+      "Date": "2027-11-01",
+      "Model": "Log-SARIMA Weather",
+      "Forecast_MWh": 43630.53,
+      "Lower_95_MWh": 39068.06,
+      "Upper_95_MWh": 46654.21,
+      "Actual_MWh": null,
+      "Scenario": "climatology"
+    },
+    {
+      "Year": 2027,
+      "Date": "2027-12-01",
+      "Model": "Log-SARIMA Weather",
+      "Forecast_MWh": 42561.74,
+      "Lower_95_MWh": 37999.27,
+      "Upper_95_MWh": 45585.43,
+      "Actual_MWh": null,
+      "Scenario": "climatology"
+    },
+    {
+      "Year": 2027,
+      "Date": "2027-01-01",
+      "Model": "Log-Linear Trend",
+      "Forecast_MWh": 42986.99,
+      "Lower_95_MWh": 39358.79,
+      "Upper_95_MWh": 48391.51,
+      "Actual_MWh": null,
+      "Scenario": "climatology"
+    },
+    {
+      "Year": 2027,
+      "Date": "2027-02-01",
+      "Model": "Log-Linear Trend",
+      "Forecast_MWh": 42547.98,
+      "Lower_95_MWh": 38919.78,
+      "Upper_95_MWh": 47952.5,
+      "Actual_MWh": null,
+      "Scenario": "climatology"
+    },
+    {
+      "Year": 2027,
+      "Date": "2027-03-01",
+      "Model": "Log-Linear Trend",
+      "Forecast_MWh": 42332.67,
+      "Lower_95_MWh": 38704.46,
+      "Upper_95_MWh": 47737.19,
+      "Actual_MWh": null,
+      "Scenario": "climatology"
+    },
+    {
+      "Year": 2027,
+      "Date": "2027-04-01",
+      "Model": "Log-Linear Trend",
+      "Forecast_MWh": 41000.03,
+      "Lower_95_MWh": 37371.83,
+      "Upper_95_MWh": 46404.55,
+      "Actual_MWh": null,
+      "Scenario": "climatology"
+    },
+    {
+      "Year": 2027,
+      "Date": "2027-05-01",
+      "Model": "Log-Linear Trend",
+      "Forecast_MWh": 49935.75,
+      "Lower_95_MWh": 46307.55,
+      "Upper_95_MWh": 55340.27,
+      "Actual_MWh": null,
+      "Scenario": "climatology"
+    },
+    {
+      "Year": 2027,
+      "Date": "2027-06-01",
+      "Model": "Log-Linear Trend",
+      "Forecast_MWh": 50894.18,
+      "Lower_95_MWh": 47265.98,
+      "Upper_95_MWh": 56298.7,
+      "Actual_MWh": null,
+      "Scenario": "climatology"
+    },
+    {
+      "Year": 2027,
+      "Date": "2027-07-01",
+      "Model": "Log-Linear Trend",
+      "Forecast_MWh": 49060.89,
+      "Lower_95_MWh": 45432.69,
+      "Upper_95_MWh": 54465.41,
+      "Actual_MWh": null,
+      "Scenario": "climatology"
+    },
+    {
+      "Year": 2027,
+      "Date": "2027-08-01",
+      "Model": "Log-Linear Trend",
+      "Forecast_MWh": 45239.52,
+      "Lower_95_MWh": 41611.32,
+      "Upper_95_MWh": 50644.04,
+      "Actual_MWh": null,
+      "Scenario": "climatology"
+    },
+    {
+      "Year": 2027,
+      "Date": "2027-09-01",
+      "Model": "Log-Linear Trend",
+      "Forecast_MWh": 47391.33,
+      "Lower_95_MWh": 43763.13,
+      "Upper_95_MWh": 52795.85,
+      "Actual_MWh": null,
+      "Scenario": "climatology"
+    },
+    {
+      "Year": 2027,
+      "Date": "2027-10-01",
+      "Model": "Log-Linear Trend",
+      "Forecast_MWh": 46657.12,
+      "Lower_95_MWh": 43028.92,
+      "Upper_95_MWh": 52061.64,
+      "Actual_MWh": null,
+      "Scenario": "climatology"
+    },
+    {
+      "Year": 2027,
+      "Date": "2027-11-01",
+      "Model": "Log-Linear Trend",
+      "Forecast_MWh": 45320.24,
+      "Lower_95_MWh": 41692.04,
+      "Upper_95_MWh": 50724.76,
+      "Actual_MWh": null,
+      "Scenario": "climatology"
+    },
+    {
+      "Year": 2027,
+      "Date": "2027-12-01",
+      "Model": "Log-Linear Trend",
+      "Forecast_MWh": 47333.83,
+      "Lower_95_MWh": 43705.63,
+      "Upper_95_MWh": 52738.35,
+      "Actual_MWh": null,
+      "Scenario": "climatology"
+    }
+  ],
+  "annualHistory": [
+    {
+      "Year": 2021,
+      "Annual_Energy_Purchased_MWh": 370661.97,
+      "Months_Reported": 12,
+      "Average_Monthly_Purchase_MWh": 30888.5,
+      "Year_Coverage": "Complete Year"
+    },
+    {
+      "Year": 2022,
+      "Annual_Energy_Purchased_MWh": 405082.83,
+      "Months_Reported": 12,
+      "Average_Monthly_Purchase_MWh": 33756.9,
+      "Year_Coverage": "Complete Year"
+    },
+    {
+      "Year": 2023,
+      "Annual_Energy_Purchased_MWh": 421492.77,
+      "Months_Reported": 12,
+      "Average_Monthly_Purchase_MWh": 35124.4,
+      "Year_Coverage": "Complete Year"
+    },
+    {
+      "Year": 2024,
+      "Annual_Energy_Purchased_MWh": 475663.21,
+      "Months_Reported": 12,
+      "Average_Monthly_Purchase_MWh": 39638.6,
+      "Year_Coverage": "Complete Year"
+    },
+    {
+      "Year": 2025,
+      "Annual_Energy_Purchased_MWh": 487371.58,
+      "Months_Reported": 12,
+      "Average_Monthly_Purchase_MWh": 40614.3,
+      "Year_Coverage": "Complete Year"
+    },
+    {
+      "Year": 2026,
+      "Annual_Energy_Purchased_MWh": 463934.51,
+      "Months_Reported": 11,
+      "Average_Monthly_Purchase_MWh": 42175.86,
+      "Year_Coverage": "Partial Year"
+    }
+  ],
+  "climatology2026": [
+    {
+      "Date": "2026-01-01",
+      "Forecast_MWh": 40296.41,
+      "Lower_95_MWh": 35733.94,
+      "Upper_95_MWh": 43320.09,
+      "Actual_MWh": 40778.46
+    },
+    {
+      "Date": "2026-02-01",
+      "Forecast_MWh": 39914.96,
+      "Lower_95_MWh": 35352.49,
+      "Upper_95_MWh": 42938.65,
+      "Actual_MWh": 40532.87
+    },
+    {
+      "Date": "2026-03-01",
+      "Forecast_MWh": 39521.73,
+      "Lower_95_MWh": 34959.26,
+      "Upper_95_MWh": 42545.41,
+      "Actual_MWh": 38431.3
+    },
+    {
+      "Date": "2026-04-01",
+      "Forecast_MWh": 38173.99,
+      "Lower_95_MWh": 33611.52,
+      "Upper_95_MWh": 41197.68,
+      "Actual_MWh": 35911.39
+    },
+    {
+      "Date": "2026-05-01",
+      "Forecast_MWh": 47481.17,
+      "Lower_95_MWh": 42918.7,
+      "Upper_95_MWh": 50504.85,
+      "Actual_MWh": 44973.47
+    },
+    {
+      "Date": "2026-06-01",
+      "Forecast_MWh": 48166.36,
+      "Lower_95_MWh": 43603.89,
+      "Upper_95_MWh": 51190.05,
+      "Actual_MWh": 48823.62
+    },
+    {
+      "Date": "2026-07-01",
+      "Forecast_MWh": 44526.17,
+      "Lower_95_MWh": 39963.7,
+      "Upper_95_MWh": 47549.85,
+      "Actual_MWh": 45715.88
+    },
+    {
+      "Date": "2026-08-01",
+      "Forecast_MWh": 40823.27,
+      "Lower_95_MWh": 36260.8,
+      "Upper_95_MWh": 43846.95,
+      "Actual_MWh": 42136.68
+    },
+    {
+      "Date": "2026-09-01",
+      "Forecast_MWh": 43223.58,
+      "Lower_95_MWh": 38661.11,
+      "Upper_95_MWh": 46247.26,
+      "Actual_MWh": 42777.76
+    },
+    {
+      "Date": "2026-10-01",
+      "Forecast_MWh": 41974.18,
+      "Lower_95_MWh": 37411.71,
+      "Upper_95_MWh": 44997.87,
+      "Actual_MWh": 41684.39
+    },
+    {
+      "Date": "2026-11-01",
+      "Forecast_MWh": 40800.32,
+      "Lower_95_MWh": 36237.85,
+      "Upper_95_MWh": 43824.0,
+      "Actual_MWh": 42168.7
+    },
+    {
+      "Date": "2026-12-01",
+      "Forecast_MWh": 42029.99,
+      "Lower_95_MWh": 37467.52,
+      "Upper_95_MWh": 45053.68,
+      "Actual_MWh": null
+    }
+  ],
+  "scenarioScores2026": [
+    {
+      "Scenario": "Climatological weather",
+      "Observed Months": 11,
+      "MAE_MWh": 1111.37,
+      "RMSE_MWh": 1312.14,
+      "MAPE (%)": 2.68
+    },
+    {
+      "Scenario": "Actual weather, ex-post",
+      "Observed Months": 11,
+      "MAE_MWh": 1146.11,
+      "RMSE_MWh": 1352.45,
+      "MAPE (%)": 2.69
+    }
+  ],
+  "weatherComparison2026": [
+    {
+      "Date": "2026-01-01",
+      "T2M_Actual": 25.97,
+      "T2M_MAX_Actual": 30.17,
+      "RH2M_Actual": 75.87,
+      "APPARENT_T2M_Actual": 27.94,
+      "PRECIPITATION_Actual": 119.1,
+      "SUNSHINE_HOURS_Actual": 282.0,
+      "T2M_Climatology": 25.84,
+      "T2M_MAX_Climatology": 29.19,
+      "RH2M_Climatology": 80.33,
+      "APPARENT_T2M_Climatology": 27.74,
+      "PRECIPITATION_Climatology": 152.18,
+      "SUNSHINE_HOURS_Climatology": 280.32,
+      "T2M_Difference": 0.12,
+      "T2M_MAX_Difference": 0.98,
+      "RH2M_Difference": -4.46,
+      "APPARENT_T2M_Difference": 0.21,
+      "PRECIPITATION_Difference": -33.08,
+      "SUNSHINE_HOURS_Difference": 1.68
+    },
+    {
+      "Date": "2026-02-01",
+      "T2M_Actual": 25.6,
+      "T2M_MAX_Actual": 29.24,
+      "RH2M_Actual": 80.54,
+      "APPARENT_T2M_Actual": 27.55,
+      "PRECIPITATION_Actual": 165.2,
+      "SUNSHINE_HOURS_Actual": 248.34,
+      "T2M_Climatology": 26.31,
+      "T2M_MAX_Climatology": 30.17,
+      "RH2M_Climatology": 77.05,
+      "APPARENT_T2M_Climatology": 28.15,
+      "PRECIPITATION_Climatology": 90.76,
+      "SUNSHINE_HOURS_Climatology": 270.95,
+      "T2M_Difference": -0.71,
+      "T2M_MAX_Difference": -0.93,
+      "RH2M_Difference": 3.49,
+      "APPARENT_T2M_Difference": -0.6,
+      "PRECIPITATION_Difference": 74.44,
+      "SUNSHINE_HOURS_Difference": -22.61
+    },
+    {
+      "Date": "2026-03-01",
+      "T2M_Actual": 27.1,
+      "T2M_MAX_Actual": 32.29,
+      "RH2M_Actual": 65.76,
+      "APPARENT_T2M_Actual": 28.29,
+      "PRECIPITATION_Actual": 21.4,
+      "SUNSHINE_HOURS_Actual": 345.91,
+      "T2M_Climatology": 27.24,
+      "T2M_MAX_Climatology": 31.56,
+      "RH2M_Climatology": 74.4,
+      "APPARENT_T2M_Climatology": 29.55,
+      "PRECIPITATION_Climatology": 109.68,
+      "SUNSHINE_HOURS_Climatology": 329.57,
+      "T2M_Difference": -0.14,
+      "T2M_MAX_Difference": 0.73,
+      "RH2M_Difference": -8.64,
+      "APPARENT_T2M_Difference": -1.27,
+      "PRECIPITATION_Difference": -88.28,
+      "SUNSHINE_HOURS_Difference": 16.34
+    },
+    {
+      "Date": "2026-04-01",
+      "T2M_Actual": 29.47,
+      "T2M_MAX_Actual": 35.63,
+      "RH2M_Actual": 57.23,
+      "APPARENT_T2M_Actual": 31.31,
+      "PRECIPITATION_Actual": 25.2,
+      "SUNSHINE_HOURS_Actual": 350.92,
+      "T2M_Climatology": 28.36,
+      "T2M_MAX_Climatology": 33.08,
+      "RH2M_Climatology": 70.9,
+      "APPARENT_T2M_Climatology": 31.36,
+      "PRECIPITATION_Climatology": 133.78,
+      "SUNSHINE_HOURS_Climatology": 319.29,
+      "T2M_Difference": 1.11,
+      "T2M_MAX_Difference": 2.56,
+      "RH2M_Difference": -13.67,
+      "APPARENT_T2M_Difference": -0.06,
+      "PRECIPITATION_Difference": -108.58,
+      "SUNSHINE_HOURS_Difference": 31.63
+    },
+    {
+      "Date": "2026-05-01",
+      "T2M_Actual": 29.25,
+      "T2M_MAX_Actual": 34.11,
+      "RH2M_Actual": 70.99,
+      "APPARENT_T2M_Actual": 33.3,
+      "PRECIPITATION_Actual": 80.0,
+      "SUNSHINE_HOURS_Actual": 344.94,
+      "T2M_Climatology": 28.21,
+      "T2M_MAX_Climatology": 32.62,
+      "RH2M_Climatology": 76.55,
+      "APPARENT_T2M_Climatology": 32.47,
+      "PRECIPITATION_Climatology": 158.12,
+      "SUNSHINE_HOURS_Climatology": 322.13,
+      "T2M_Difference": 1.04,
+      "T2M_MAX_Difference": 1.49,
+      "RH2M_Difference": -5.57,
+      "APPARENT_T2M_Difference": 0.83,
+      "PRECIPITATION_Difference": -78.12,
+      "SUNSHINE_HOURS_Difference": 22.81
+    },
+    {
+      "Date": "2026-06-01",
+      "T2M_Actual": 27.81,
+      "T2M_MAX_Actual": 31.65,
+      "RH2M_Actual": 80.55,
+      "APPARENT_T2M_Actual": 32.78,
+      "PRECIPITATION_Actual": 164.9,
+      "SUNSHINE_HOURS_Actual": 308.49,
+      "T2M_Climatology": 26.98,
+      "T2M_MAX_Climatology": 30.4,
+      "RH2M_Climatology": 83.03,
+      "APPARENT_T2M_Climatology": 31.75,
+      "PRECIPITATION_Climatology": 215.96,
+      "SUNSHINE_HOURS_Climatology": 282.33,
+      "T2M_Difference": 0.84,
+      "T2M_MAX_Difference": 1.25,
+      "RH2M_Difference": -2.49,
+      "APPARENT_T2M_Difference": 1.03,
+      "PRECIPITATION_Difference": -51.06,
+      "SUNSHINE_HOURS_Difference": 26.15
+    },
+    {
+      "Date": "2026-07-01",
+      "T2M_Actual": 26.61,
+      "T2M_MAX_Actual": 29.95,
+      "RH2M_Actual": 86.02,
+      "APPARENT_T2M_Actual": 31.56,
+      "PRECIPITATION_Actual": 323.9,
+      "SUNSHINE_HOURS_Actual": 290.03,
+      "T2M_Climatology": 26.72,
+      "T2M_MAX_Climatology": 29.6,
+      "RH2M_Climatology": 84.38,
+      "APPARENT_T2M_Climatology": 30.8,
+      "PRECIPITATION_Climatology": 245.4,
+      "SUNSHINE_HOURS_Climatology": 273.47,
+      "T2M_Difference": -0.1,
+      "T2M_MAX_Difference": 0.35,
+      "RH2M_Difference": 1.64,
+      "APPARENT_T2M_Difference": 0.76,
+      "PRECIPITATION_Difference": 78.5,
+      "SUNSHINE_HOURS_Difference": 16.56
+    },
+    {
+      "Date": "2026-08-01",
+      "T2M_Actual": 27.48,
+      "T2M_MAX_Actual": 30.09,
+      "RH2M_Actual": 81.23,
+      "APPARENT_T2M_Actual": 31.1,
+      "PRECIPITATION_Actual": 157.3,
+      "SUNSHINE_HOURS_Actual": 335.28,
+      "T2M_Climatology": 26.76,
+      "T2M_MAX_Climatology": 29.99,
+      "RH2M_Climatology": 83.36,
+      "APPARENT_T2M_Climatology": 31.15,
+      "PRECIPITATION_Climatology": 189.64,
+      "SUNSHINE_HOURS_Climatology": 294.98,
+      "T2M_Difference": 0.72,
+      "T2M_MAX_Difference": 0.1,
+      "RH2M_Difference": -2.13,
+      "APPARENT_T2M_Difference": -0.05,
+      "PRECIPITATION_Difference": -32.34,
+      "SUNSHINE_HOURS_Difference": 40.3
+    },
+    {
+      "Date": "2026-09-01",
+      "T2M_Actual": 26.98,
+      "T2M_MAX_Actual": 30.55,
+      "RH2M_Actual": 84.06,
+      "APPARENT_T2M_Actual": 31.83,
+      "PRECIPITATION_Actual": 178.8,
+      "SUNSHINE_HOURS_Actual": 291.85,
+      "T2M_Climatology": 26.61,
+      "T2M_MAX_Climatology": 29.82,
+      "RH2M_Climatology": 84.51,
+      "APPARENT_T2M_Climatology": 30.98,
+      "PRECIPITATION_Climatology": 266.48,
+      "SUNSHINE_HOURS_Climatology": 260.46,
+      "T2M_Difference": 0.37,
+      "T2M_MAX_Difference": 0.73,
+      "RH2M_Difference": -0.45,
+      "APPARENT_T2M_Difference": 0.85,
+      "PRECIPITATION_Difference": -87.68,
+      "SUNSHINE_HOURS_Difference": 31.39
+    },
+    {
+      "Date": "2026-10-01",
+      "T2M_Actual": 26.54,
+      "T2M_MAX_Actual": 30.34,
+      "RH2M_Actual": 86.48,
+      "APPARENT_T2M_Actual": 31.43,
+      "PRECIPITATION_Actual": 268.5,
+      "SUNSHINE_HOURS_Actual": 299.45,
+      "T2M_Climatology": 26.3,
+      "T2M_MAX_Climatology": 29.84,
+      "RH2M_Climatology": 85.76,
+      "APPARENT_T2M_Climatology": 30.64,
+      "PRECIPITATION_Climatology": 299.5,
+      "SUNSHINE_HOURS_Climatology": 259.18,
+      "T2M_Difference": 0.23,
+      "T2M_MAX_Difference": 0.5,
+      "RH2M_Difference": 0.72,
+      "APPARENT_T2M_Difference": 0.79,
+      "PRECIPITATION_Difference": -31.0,
+      "SUNSHINE_HOURS_Difference": 40.27
+    },
+    {
+      "Date": "2026-11-01",
+      "T2M_Actual": 27.6,
+      "T2M_MAX_Actual": 31.81,
+      "RH2M_Actual": 76.53,
+      "APPARENT_T2M_Actual": 30.49,
+      "PRECIPITATION_Actual": 70.2,
+      "SUNSHINE_HOURS_Actual": 329.2,
+      "T2M_Climatology": 26.6,
+      "T2M_MAX_Climatology": 30.25,
+      "RH2M_Climatology": 82.93,
+      "APPARENT_T2M_Climatology": 30.08,
+      "PRECIPITATION_Climatology": 162.7,
+      "SUNSHINE_HOURS_Climatology": 276.73,
+      "T2M_Difference": 1.01,
+      "T2M_MAX_Difference": 1.56,
+      "RH2M_Difference": -6.4,
+      "APPARENT_T2M_Difference": 0.42,
+      "PRECIPITATION_Difference": -92.5,
+      "SUNSHINE_HOURS_Difference": 52.47
+    },
+    {
+      "Date": "2026-12-01",
+      "T2M_Actual": 27.3,
+      "T2M_MAX_Actual": 31.17,
+      "RH2M_Actual": 78.54,
+      "APPARENT_T2M_Actual": 29.94,
+      "PRECIPITATION_Actual": 77.1,
+      "SUNSHINE_HOURS_Actual": 196.57,
+      "T2M_Climatology": 26.31,
+      "T2M_MAX_Climatology": 29.8,
+      "RH2M_Climatology": 81.15,
+      "APPARENT_T2M_Climatology": 28.84,
+      "PRECIPITATION_Climatology": 127.88,
+      "SUNSHINE_HOURS_Climatology": 280.65,
+      "T2M_Difference": 0.99,
+      "T2M_MAX_Difference": 1.37,
+      "RH2M_Difference": -2.6,
+      "APPARENT_T2M_Difference": 1.1,
+      "PRECIPITATION_Difference": -50.78,
+      "SUNSHINE_HOURS_Difference": -84.08
+    }
+  ],
+  "weatherAssumptions2027": [
+    {
+      "Date": "2027-01-01",
+      "T2M": 25.86,
+      "T2M_MAX": 29.35,
+      "RH2M": 79.59,
+      "APPARENT_T2M": 27.77,
+      "PRECIPITATION": 146.67,
+      "SUNSHINE_HOURS": 280.6,
+      "Year": 2027,
+      "Month": 1,
+      "Month_Name": "Jan"
+    },
+    {
+      "Date": "2027-02-01",
+      "T2M": 26.19,
+      "T2M_MAX": 30.01,
+      "RH2M": 77.63,
+      "APPARENT_T2M": 28.05,
+      "PRECIPITATION": 103.17,
+      "SUNSHINE_HOURS": 267.18,
+      "Year": 2027,
+      "Month": 2,
+      "Month_Name": "Feb"
+    },
+    {
+      "Date": "2027-03-01",
+      "T2M": 27.22,
+      "T2M_MAX": 31.68,
+      "RH2M": 72.96,
+      "APPARENT_T2M": 29.34,
+      "PRECIPITATION": 94.97,
+      "SUNSHINE_HOURS": 332.29,
+      "Year": 2027,
+      "Month": 3,
+      "Month_Name": "Mar"
+    },
+    {
+      "Date": "2027-04-01",
+      "T2M": 28.54,
+      "T2M_MAX": 33.5,
+      "RH2M": 68.62,
+      "APPARENT_T2M": 31.35,
+      "PRECIPITATION": 115.68,
+      "SUNSHINE_HOURS": 324.56,
+      "Year": 2027,
+      "Month": 4,
+      "Month_Name": "Apr"
+    },
+    {
+      "Date": "2027-05-01",
+      "T2M": 28.38,
+      "T2M_MAX": 32.87,
+      "RH2M": 75.63,
+      "APPARENT_T2M": 32.6,
+      "PRECIPITATION": 145.1,
+      "SUNSHINE_HOURS": 325.93,
+      "Year": 2027,
+      "Month": 5,
+      "Month_Name": "May"
+    },
+    {
+      "Date": "2027-06-01",
+      "T2M": 27.11,
+      "T2M_MAX": 30.61,
+      "RH2M": 82.62,
+      "APPARENT_T2M": 31.92,
+      "PRECIPITATION": 207.45,
+      "SUNSHINE_HOURS": 286.69,
+      "Year": 2027,
+      "Month": 6,
+      "Month_Name": "Jun"
+    },
+    {
+      "Date": "2027-07-01",
+      "T2M": 26.7,
+      "T2M_MAX": 29.66,
+      "RH2M": 84.66,
+      "APPARENT_T2M": 30.93,
+      "PRECIPITATION": 258.48,
+      "SUNSHINE_HOURS": 276.23,
+      "Year": 2027,
+      "Month": 7,
+      "Month_Name": "Jul"
+    },
+    {
+      "Date": "2027-08-01",
+      "T2M": 26.88,
+      "T2M_MAX": 30.01,
+      "RH2M": 83.0,
+      "APPARENT_T2M": 31.14,
+      "PRECIPITATION": 184.25,
+      "SUNSHINE_HOURS": 301.7,
+      "Year": 2027,
+      "Month": 8,
+      "Month_Name": "Aug"
+    },
+    {
+      "Date": "2027-09-01",
+      "T2M": 26.68,
+      "T2M_MAX": 29.94,
+      "RH2M": 84.44,
+      "APPARENT_T2M": 31.12,
+      "PRECIPITATION": 251.87,
+      "SUNSHINE_HOURS": 265.7,
+      "Year": 2027,
+      "Month": 9,
+      "Month_Name": "Sep"
+    },
+    {
+      "Date": "2027-10-01",
+      "T2M": 26.34,
+      "T2M_MAX": 29.92,
+      "RH2M": 85.88,
+      "APPARENT_T2M": 30.77,
+      "PRECIPITATION": 294.33,
+      "SUNSHINE_HOURS": 265.89,
+      "Year": 2027,
+      "Month": 10,
+      "Month_Name": "Oct"
+    },
+    {
+      "Date": "2027-11-01",
+      "T2M": 26.77,
+      "T2M_MAX": 30.51,
+      "RH2M": 81.86,
+      "APPARENT_T2M": 30.15,
+      "PRECIPITATION": 147.28,
+      "SUNSHINE_HOURS": 285.48,
+      "Year": 2027,
+      "Month": 11,
+      "Month_Name": "Nov"
+    },
+    {
+      "Date": "2027-12-01",
+      "T2M": 26.31,
+      "T2M_MAX": 29.8,
+      "RH2M": 81.15,
+      "APPARENT_T2M": 28.84,
+      "PRECIPITATION": 127.88,
+      "SUNSHINE_HOURS": 280.65,
+      "Year": 2027,
+      "Month": 12,
+      "Month_Name": "Dec"
+    }
+  ],
+  "seasonality": [
+    {
+      "Month": 1,
+      "Average_Energy_MWh": 33586.844,
+      "Average_Daily_MWh": 1083.447,
+      "Mean_Seasonal_Index": 0.915,
+      "Seasonal_Index_Std": 0.037,
+      "Years_Represented": 5,
+      "Month_Name": "Jan"
+    },
+    {
+      "Month": 2,
+      "Average_Energy_MWh": 33242.371,
+      "Average_Daily_MWh": 1178.244,
+      "Mean_Seasonal_Index": 0.994,
+      "Seasonal_Index_Std": 0.039,
+      "Years_Represented": 5,
+      "Month_Name": "Feb"
+    },
+    {
+      "Month": 3,
+      "Average_Energy_MWh": 33351.556,
+      "Average_Daily_MWh": 1075.857,
+      "Mean_Seasonal_Index": 0.908,
+      "Seasonal_Index_Std": 0.029,
+      "Years_Represented": 5,
+      "Month_Name": "Mar"
+    },
+    {
+      "Month": 4,
+      "Average_Energy_MWh": 32489.432,
+      "Average_Daily_MWh": 1082.981,
+      "Mean_Seasonal_Index": 0.915,
+      "Seasonal_Index_Std": 0.021,
+      "Years_Represented": 5,
+      "Month_Name": "Apr"
+    },
+    {
+      "Month": 5,
+      "Average_Energy_MWh": 39491.423,
+      "Average_Daily_MWh": 1273.917,
+      "Mean_Seasonal_Index": 1.073,
+      "Seasonal_Index_Std": 0.041,
+      "Years_Represented": 5,
+      "Month_Name": "May"
+    },
+    {
+      "Month": 6,
+      "Average_Energy_MWh": 39727.099,
+      "Average_Daily_MWh": 1324.237,
+      "Mean_Seasonal_Index": 1.117,
+      "Seasonal_Index_Std": 0.056,
+      "Years_Represented": 5,
+      "Month_Name": "Jun"
+    },
+    {
+      "Month": 7,
+      "Average_Energy_MWh": 38361.323,
+      "Average_Daily_MWh": 1237.462,
+      "Mean_Seasonal_Index": 1.047,
+      "Seasonal_Index_Std": 0.031,
+      "Years_Represented": 5,
+      "Month_Name": "Jul"
+    },
+    {
+      "Month": 8,
+      "Average_Energy_MWh": 35361.735,
+      "Average_Daily_MWh": 1140.701,
+      "Mean_Seasonal_Index": 0.966,
+      "Seasonal_Index_Std": 0.017,
+      "Years_Represented": 5,
+      "Month_Name": "Aug"
+    },
+    {
+      "Month": 9,
+      "Average_Energy_MWh": 37286.663,
+      "Average_Daily_MWh": 1242.889,
+      "Mean_Seasonal_Index": 1.052,
+      "Seasonal_Index_Std": 0.017,
+      "Years_Represented": 5,
+      "Month_Name": "Sep"
+    },
+    {
+      "Month": 10,
+      "Average_Energy_MWh": 36777.872,
+      "Average_Daily_MWh": 1186.383,
+      "Mean_Seasonal_Index": 1.005,
+      "Seasonal_Index_Std": 0.039,
+      "Years_Represented": 5,
+      "Month_Name": "Oct"
+    },
+    {
+      "Month": 11,
+      "Average_Energy_MWh": 35481.21,
+      "Average_Daily_MWh": 1182.707,
+      "Mean_Seasonal_Index": 1.0,
+      "Seasonal_Index_Std": 0.029,
+      "Years_Represented": 5,
+      "Month_Name": "Nov"
+    },
+    {
+      "Month": 12,
+      "Average_Energy_MWh": 36896.945,
+      "Average_Daily_MWh": 1190.224,
+      "Mean_Seasonal_Index": 1.008,
+      "Seasonal_Index_Std": 0.033,
+      "Years_Represented": 5,
+      "Month_Name": "Dec"
+    }
+  ]
+}

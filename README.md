@@ -1,6 +1,6 @@
 # Panay Energy Grid
 
-An interactive dashboard for candidate Panay WESM bus prices, Visayas regional context, and the supplied ENGG 184 annual ILECO I demand study.
+An interactive dashboard for candidate Panay WESM bus prices, Visayas regional context, and the ENGG 184 monthly ILECO I energy purchase study.
 
 **Members:** Francesca Jeanne Revariz and Vivienne Marthine Manalo.
 
@@ -23,7 +23,7 @@ Prices are historical RTD observations, not retail tariffs. The six codes are ca
 
 Hourly/daily charts use arithmetic averages; missing observations are not filled. All interval ends use Philippine time; midnight belongs to the previous trading date. The calculator compares complete paired historical windows, preserves negative prices and estimates energy-only spot exposure. It does not predict future bills.
 
-Annual ILECO I history (2000–2024), forecasts (2025–2034) and validation are fixed saved notebook outputs, not retrained by the market-data sync. Weather seasonality is illustrative. Forecasts fitted through 2024 remain projections even for elapsed years.
+Monthly ILECO I energy purchase history (January 2021–November 2026), 2023–2025 year-ahead validation and the 2027 forecast snapshot come from FINAL ENERGY PROJECT.ipynb and its inputs. The website corrects a forecast-calendar issue described below. Market-data sync does not retrain these models. Energy is measured in MWh; December 2026 energy is missing and December weather has 19 observed days.
 
 The Panay silhouette uses Natural Earth public-domain geometry. Other provenance is listed within **Sources & methods**.
 
@@ -40,7 +40,11 @@ The application opens on **Dashboard**: a dark, single-screen snapshot with four
 - `theme.css` and `theme.js`: shared semantic colors, persistent light/dark choice and canvas/legend palettes across every tab.
 - `interface.js`: navigation, filter presentation and pointer/keyboard chart inspection.
 - `overview.js`: the fixed latest-snapshot dashboard and calculator page layout. The dashboard uses a common observed timestamp across all six buses and the regional series, with prices displayed in PHP/kWh independently of Market settings.
-- `app.js`: existing market calculations, maps, notebook views, definitions, calculator and CSV exports.
+- `app.js`: market calculations, maps, definitions, calculator and shared routing.
+- `demand.js` and `demand.css`: monthly energy purchase dashboard and CSV exports.
+- `demand-data.js`: generated, reviewed monthly purchase/weather/model snapshot.
+- `data/`: purchase CSV, full-precision monthly weather, frozen calendar features, saved notebook tables and calendar-correction record.
+- `tools/build_demand.py`: offline data regeneration and forecast-calendar verification.
 - `hosted-source.js`: deployed snapshot loading, refresh and cached fallback.
 - `sync_sheets.py`: public Sheets validation and static build, including all interface assets.
 
@@ -50,8 +54,31 @@ Serve the checked-in snapshot for interface work with `python -m http.server 877
 
 ## Validation
 
-Run `python -m unittest test_sync.py`, `node tests/test-analytics.cjs`, `node tests/test-refresh.cjs`, and `node tests/test-theme.cjs`. Syntax checks are `node --check app.js`, `node --check interface.js`, `node --check overview.js`, `node --check theme.js`, and `node --check hosted-source.js`.
+Run `python -m unittest test_sync.py`, `node tests/test-analytics.cjs`, `node tests/test-refresh.cjs`, `node tests/test-theme.cjs`, and `node tests/test-demand.cjs`. Syntax checks are `node --check app.js`, `node --check interface.js`, `node --check overview.js`, `node --check theme.js`, and `node --check hosted-source.js`.
 
 The analytical regression suite covers Philippine-time interval boundaries, gaps/null values, signed schedules, price units, complete paired load-shift windows, negative prices, notebook outputs and both CSV export types. The interface refactor was also compared against the original code across 258 full-snapshot aggregations; results and the embedded notebook data matched. Browser checks cover navigation, all node/variable selectors, date presets, resolutions, map selection, chart readouts, definitions, calculator controls and exports at desktop, tablet and phone sizes.
 
-Charts support pointer inspection, tap-to-pin, arrow keys, Home/End and Escape. Definitions open only on click or Enter/Space. Demand projections remain the saved notebook outputs; this interface change does not add or retrain forecasting models.
+Charts support pointer inspection, tap-to-pin, arrow keys, Home/End and Escape. Definitions open only on click or Enter/Space. Demand uses saved notebook validation/earlier evaluation outputs and calendar-corrected 2027 forecasts. The original annual study remains archived in the embedded research payload for historical compatibility; it is no longer the Demand page.
+
+## Monthly energy purchase dashboard
+
+The Demand page follows the DEMAND DASHBOARD specification: **Actual and Forecast**, **Weather, Climatology, & Seasonality**, and **Model Performance & Configuration**. It includes model/year/weather-scenario selectors, a twelve-month 2027 table, annual observed totals, supplier filters, six weather variables, partial-month coverage, climatological inputs, daily-adjusted seasonality with standard deviation, validation scorecards, and CSV exports. Supplier energy is derived as purchased MWh × reported signed share / 100; unavailable shares remain null.
+
+### Calendar correction and reproducibility
+
+The notebook trains through November 2026 but sends twelve January–December 2027 weather rows to a SARIMAX forecast that actually starts in December 2026. Its Log-Linear time union also omits the elapsed December month. The offline builder forecasts 13 consecutive SARIMAX months from December 2026 and selects January–December 2027; Log-Linear uses a complete monthly time index. Model equations and saved 2023–2025 validation metrics are retained. The original-model reproduction is checked before publishing corrected outputs; it differs from the rounded notebook SARIMAX values by at most 1.075 MWh per month in the recorded runtime.
+
+The corrected 2027 annual point forecasts are **532,691.91 MWh** for Log-SARIMAX (notebook: 531,174.72) and **553,666.39 MWh** for Log-Linear (notebook: 550,700.53). See `data/calendar-correction.json` for full totals, offsets, library versions and the convergence check. Empirical monthly bounds reuse the saved validation residual quantiles; they are not guaranteed prediction probabilities. Annual confidence bounds are intentionally not formed by summing monthly bounds.
+
+Input provenance: `data/energy-purchased.csv` is the supplied source used by the notebook; `data/weather-monthly.csv` reproduces its Open-Meteo flatbuffer request at latitude 10.7811, longitude 122.4644, timezone Asia/Manila, 2021-01-01 through 2026-12-19. Daily temperature/humidity are averaged, rain/sunshine summed, and sunshine converted to hours. The retrieved 2026 weather matches saved notebook values at their displayed precision. `data/calendar-features.csv` freezes the notebook holiday/calendar features (holidays 0.111); no changing holiday lookup runs during regeneration. Notebook tables were read from the saved HTML outputs of notebook modified 2026-12-20T23:08:59.570Z.
+
+Install the modeling requirements into a virtual environment and run:
+
+```sh
+python -m pip install -r tools/requirements-demand.txt
+python tools/build_demand.py
+python -m unittest discover -s tests -p test_demand_models.py
+node tests/test-demand.cjs
+```
+
+The original Colab file has not been edited. Apply the same calendar correction there before exporting another 2027 snapshot. A future refresh should update the reviewed input cutoffs and snapshot checks, regenerate data, and rerun the checks before deployment. Hourly market deployment copies the reviewed static snapshot and runs the Node/Python regression suites; it does not refit models.

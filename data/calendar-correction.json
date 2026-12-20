@@ -1,0 +1,30 @@
+{
+  "trainingCutoff": "2026-11-01",
+  "bridgeMonth": "2026-12-01",
+  "targetStart": "2027-01-01",
+  "targetEnd": "2027-12-01",
+  "converged": true,
+  "description": "SARIMAX forecasts 13 consecutive months from December 2026, then selects January\u2013December 2027. Log-Linear uses elapsed calendar months, including December 2026.",
+  "packages": {
+    "numpy": "2.3.5",
+    "pandas": "3.0.1",
+    "statsmodels": "0.15.0",
+    "scipy": "1.18.1"
+  },
+  "models": {
+    "Log-SARIMA Weather": {
+      "originalAnnualMWh": 531174.72,
+      "correctedAnnualMWh": 532691.908864,
+      "baselineMaximumDifferenceMWh": 1.074814,
+      "intervalLowerOffsetMWh": -4562.47,
+      "intervalUpperOffsetMWh": 3023.68
+    },
+    "Log-Linear Trend": {
+      "originalAnnualMWh": 550700.53,
+      "correctedAnnualMWh": 553666.387345,
+      "baselineMaximumDifferenceMWh": 0.004226,
+      "intervalLowerOffsetMWh": -3628.2,
+      "intervalUpperOffsetMWh": 5404.52
+    }
+  }
+}

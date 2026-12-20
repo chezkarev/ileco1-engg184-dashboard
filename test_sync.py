@@ -42,7 +42,7 @@ class SyncTests(unittest.TestCase):
             self.assertTrue((output/'index.html').exists())
             self.assertEqual((output/'iemop-panay-network.svg').read_bytes(),(sync.ROOT/'iemop-panay-network.svg').read_bytes())
             page=(output/'index.html').read_text(encoding='utf-8')
-            for asset in ('theme.css','theme.js','interface.js','app.js'):
+            for asset in ('theme.css','theme.js','interface.js','app.js','demand.css','demand.js','demand-data.js'):
                 digest=sync.hashlib.sha256((output/asset).read_bytes()).hexdigest()[:12]
                 self.assertIn('"'+asset+'?v='+digest+'"',page)
 

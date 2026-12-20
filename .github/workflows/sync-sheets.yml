@@ -27,6 +27,16 @@ jobs:
       - uses: actions/setup-python@v5
         with:
           python-version: '3.12'
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '24'
+      - name: Check dashboard calculations and data snapshot
+        run: |
+          python -m unittest test_sync.py
+          node tests/test-analytics.cjs
+          node tests/test-demand.cjs
+          node tests/test-refresh.cjs
+          node tests/test-theme.cjs
       - name: Validate and sync all seven Google Sheets tabs
         run: python sync_sheets.py
       - uses: actions/configure-pages@v5

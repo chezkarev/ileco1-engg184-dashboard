@@ -158,7 +158,7 @@ assert.ok(scenario('higherPriceRows,scenarioStart,scenarioStart+172800000,500,3,
 context.negativePriceRows = rows.map(row => row[0] > start + 86400000 ? [row[0], 0, -1000] : row);
 assert.ok(Math.abs(scenario('negativePriceRows,scenarioStart,scenarioStart+172800000,500,3,1080,120').saving - 14340) < 1e-7);
 
-// Verify saved research tables and all four annual model exports.
+// Preserve the archived annual research tables used by the original study.
 assert.equal(evaluate('history.length'), 25);
 assert.equal(evaluate('annual.length'), 10);
 assert.equal(evaluate("history.at(-1)['Coincident Peak MW']"), 83.86);
@@ -167,15 +167,6 @@ assert.equal(evaluate('rollingMetrics.length'), 5);
 assert.equal(evaluate("Research.tables['14'][0].records.length"), 12);
 
 (async () => {
-  for (const model of ['Log-Linear', 'Linear Full', 'Linear 10-Year Recent', 'Linear 5-Year Recent']) {
-    fields.demandModel.value = model;
-    evaluate('exportDemand()');
-    const text = await blob.text();
-    const lines = text.trim().split(/\r?\n/);
-    assert.equal(lines.length, 46); // Header + 25 historical + 10 model + 10 PSPP.
-    assert.ok(download.startsWith('ILECO_I_annual_'));
-    assert.ok(text.includes(model));
-  }
   evaluate("resolution='hour';view={node:'08STBAR_SS1',nm:'LMP',rm:'GENERATION',series:aggregate(exampleRows,'LMP','node'),regional:[]}");
   evaluate('csv()');
   const text = await blob.text();
@@ -183,5 +174,5 @@ assert.equal(evaluate("Research.tables['14'][0].records.length"), 12);
   assert.ok(text.includes('2026-08-24T00:00:00+08:00'));
   assert.ok(text.includes('PHP/kWh'));
   assert.ok(text.includes('"3"'));
-  console.log('Passed: interval boundaries, missing values, signed schedules, price units, load shifts, notebook data and both CSV export types.');
+  console.log('Passed: interval boundaries, missing values, signed schedules, price units, load shifts, archived notebook data and market CSV exports.');
 })().catch(error => { console.error(error); process.exitCode = 1; });
