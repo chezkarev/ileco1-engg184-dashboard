@@ -1,0 +1,27 @@
+/* Frozen study integrity and the native-page asset contract. */
+const assert=require('node:assert/strict');
+const fs=require('node:fs'),path=require('node:path'),vm=require('node:vm');
+const root=path.resolve(__dirname,'..'),context=vm.createContext({window:{}});
+vm.runInContext(fs.readFileSync(path.join(root,'market-study-data.js'),'utf8'),context);
+vm.runInContext(fs.readFileSync(path.join(root,'market-study.js'),'utf8'),context);
+const data=context.window.MARKET_STUDY_DATA,markup=context.window.MarketStudy.markup();
+assert.equal(data._study.node,'08STBAR_SS1');
+assert.equal(data.hourly.length,2160);
+assert.equal(data.hourly.filter(r=>r[1]!=null&&r[2]!=null).length,2159);
+assert.equal(data.extensions.days.length,90);
+const complete=data.extensions.days.filter(d=>d.complete);
+assert.equal(complete.length,89);assert.ok(complete.every(d=>d.gap===d.p_hour-d.g_hour&&d.gap>0));
+assert.equal(Math.min(...complete.map(d=>d.gap)),1);assert.equal(Math.max(...complete.map(d=>d.gap)),12);
+assert.deepEqual(Array.from(data.extensions.cases,c=>c.summary.gap),[7,5,1]);
+assert.equal(data.extensions.weather.daily_gap.temperature.n,89);
+assert.equal(data.extensions.weather.hourly_requirement.n,2159);
+assert.ok(Math.abs(data.extensions.weather.daily_gap.temperature.adjusted_r)<.03);
+const ids=[...markup.matchAll(/\bid="([^"]+)"/g)].map(m=>m[1]);
+assert.equal(new Set(ids).size,ids.length);assert.ok(ids.every(id=>id.startsWith('ms-')));
+assert.equal((markup.match(/class="source-excerpt"/g)||[]).length,4);
+assert.ok(markup.includes('A quick guide to the terms'));assert.ok(markup.includes('Frozen historical analysis'));
+assert.ok(!markup.includes('Full working report and figures'));assert.ok(!markup.includes('C:/Users/'));
+const index=fs.readFileSync(path.join(root,'index.html'),'utf8');
+for(const asset of ['market-study.css','market-study.js','market-study-data.js'])assert.ok(index.includes('"'+asset+'"'));
+const sync=fs.readFileSync(path.join(root,'sync_sheets.py'),'utf8');for(const asset of ['market-study.css','market-study.js','market-study-data.js'])assert.ok(sync.includes("'"+asset+"'"));
+console.log('Passed: frozen coverage, daily gaps, examples, temperature samples, isolated IDs, visible sources, beginner guide and deployed assets.');

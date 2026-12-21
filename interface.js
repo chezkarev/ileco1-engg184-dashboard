@@ -2,6 +2,7 @@
 const PLATFORM_VIEWS = {
   dashboard: { label: 'Dashboard', title: 'ILECO I Energy Market Dashboard', description: 'Latest market dashboard' },
   market: { label: 'Market', title: 'Market analysis', description: 'Panay market overview' },
+  study: { label: 'Market Study', title: 'Market Study', description: 'Generation and price timing research' },
   calculator: { label: 'Calculator', title: 'Load-shift calculator', description: 'Load-shift calculator' },
   map: { label: 'Bus Map', title: 'Panay bus connections', description: 'Panay bus map' },
   demand: { label: 'Demand', title: 'ILECO I · energy purchase outlook', description: 'ILECO I energy purchases' },
@@ -13,10 +14,11 @@ function initializeInterface() {
   if (!D) return;
   icons.dashboard = '<rect x="3" y="3" width="7" height="7"/><rect x="14" y="3" width="7" height="7"/><rect x="3" y="14" width="7" height="7"/><rect x="14" y="14" width="7" height="7"/>';
   icons.calculator = '<rect x="5" y="2" width="14" height="20" rx="1"/><path d="M8 6h8M8 11h2M14 11h2M8 15h2M14 15h2M8 19h2M14 19h2"/>';
+  icons.study = '<path d="M4 3h16v18H4zM8 7h8M8 11h3M8 17l3-3 3 2 3-4"/>';
   palette.splice(0, 6, '#b9650d', '#444765', '#788ba4', '#5e8584', '#a06f62', '#9693aa');
   document.querySelector('.rail-brand').innerHTML = '<img class="ileco-logo" src="ileco-i-logo.png" alt="ILECO I logo"><span>ILECO I</span><small>Market Intelligence</small><small class="academic-note">ENGG 184 academic prototype<br>Not for operational deployment</small>';
   for (const group of ['primary', 'secondary']) {
-    const keys = group === 'primary' ? ['dashboard', 'market', 'map', 'demand'] : ['sources', 'project'];
+    const keys = group === 'primary' ? ['dashboard', 'market', 'study', 'map', 'demand'] : ['sources', 'project'];
     document.querySelector('.rail-nav.' + group).innerHTML = keys.map(key => {
       const item = PLATFORM_VIEWS[key];
       return '<button data-view="' + key + '" aria-label="' + item.description + '" aria-controls="' + key + 'View"><svg viewBox="0 0 24 24" aria-hidden="true">' + icons[key] + '</svg><span>' + item.label + '</span></button>';
@@ -38,7 +40,7 @@ function initializeInterface() {
   $('experimentalForecast').addEventListener('toggle',()=>{
     if($('experimentalForecast').open && activeView==='market') renderMarketForecast();
   });
-  for (const [key, markup] of [['dashboard', overviewMarkup()], ['calculator', '<div class="calculator-page-intro"><span class="feature-label">Decision tool</span><p>Turn historical price differences into a flexible-load scenario. Choose a bus and dates above, then compare two load windows.</p></div><div id="calculatorWorkspace"></div>'], ['map', mapMarkup()], ['demand', demandMarkup()], ['sources', sourcesMarkup()], ['project', projectMarkup()]]) {
+  for (const [key, markup] of [['dashboard', overviewMarkup()], ['study', MarketStudy.markup()], ['calculator', '<div class="calculator-page-intro"><span class="feature-label">Decision tool</span><p>Turn historical price differences into a flexible-load scenario. Choose a bus and dates above, then compare two load windows.</p></div><div id="calculatorWorkspace"></div>'], ['map', mapMarkup()], ['demand', demandMarkup()], ['sources', sourcesMarkup()], ['project', projectMarkup()]]) {
     const page = document.createElement('div');
     page.id = key + 'View';
     page.className = 'page-view';
@@ -124,8 +126,8 @@ function navigateView(key, resetScroll = true) {
   const marketControls = key === 'market' || key === 'calculator';
   $('marketFilters').hidden = !marketControls;
   $('mobileControls').hidden = !marketControls;
-  document.querySelector('.connection').hidden = ['map','demand'].includes(key);
-  $('refresh').hidden=['map','demand'].includes(key);
+  document.querySelector('.connection').hidden = ['map','demand','study'].includes(key);
+  $('refresh').hidden=['map','demand','study'].includes(key);
   document.querySelector('h1').textContent = PLATFORM_VIEWS[key].title;
   $('export').hidden = !['market', 'demand'].includes(key);
   $('export').textContent = key === 'demand' ? 'Export '+(demandMode==='weather'?'weather CSV':demandMode==='performance'?'validation CSV':'forecast CSV') : 'Export selected CSV';
@@ -133,6 +135,12 @@ function navigateView(key, resetScroll = true) {
   document.querySelector('.footer').firstElementChild.textContent = key === 'demand' ? 'Source: FINAL ENERGY PROJECT · monthly purchases, weather and validation' : 'Source: IEMOP RTD via Google Sheets · methods and station caveats in Sources & methods';
   if (marketControls) render();
   if (key === 'dashboard') renderOverview();
+  if (key === 'study') {
+    MarketStudy.bind();
+    $('rangeCaption').textContent='08STBAR_SS1 and Visayas generation · 23 Aug–20 Nov 2026 · historical study';
+    document.querySelector('.top .badge').textContent='Frozen 90-day study';
+    document.querySelector('.footer').firstElementChild.textContent='Study: IEMOP market records, official market reports and ERA5 temperature estimates';
+  }
   if (key === 'map') {
     renderNetworkMap();
     $('rangeCaption').textContent='IEMOP single-line connections · Sta. Barbara & Iloilo 1 · effective 4 Nov 2026';
@@ -145,7 +153,7 @@ function navigateView(key, resetScroll = true) {
   if (key === 'sources') $('rangeCaption').textContent = 'Data provenance, aggregation, geography and model interpretation';
   if (key === 'project') $('rangeCaption').textContent = 'Philippine electricity markets · research and utility demand planning';
   updateObservationTime();
-  document.querySelector('.footer').lastElementChild.textContent = key==='demand' ? 'Reviewed notebook snapshot · 20 Dec 2026' : 'Google Sheets · hourly sync';
+  document.querySelector('.footer').lastElementChild.textContent = key==='study' ? 'Fixed research sample · not a live forecast' : key==='demand' ? 'Reviewed notebook snapshot · 20 Dec 2026' : 'Google Sheets · hourly sync';
   window.history.replaceState(null, '', '#' + key);
   if (resetScroll) window.scrollTo({ top: 0, behavior: 'instant' });
 }

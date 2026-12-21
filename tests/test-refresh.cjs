@@ -31,6 +31,10 @@ const run = code => vm.runInContext(code, scope);
   assert.equal(run('automaticRefreshAllowed()'), false);
   await run('refreshHosted(true)');
   assert.equal(run('requests'), 0);
+  app.dataset.activeView = 'study';
+  assert.equal(run('automaticRefreshAllowed()'), false);
+  await run('refreshHosted(true)');
+  assert.equal(run('requests'), 0); // Frozen research is not a live-feed view.
   app.dataset.activeView = '';
   assert.equal(run('automaticRefreshAllowed()'), false); // Default initial route.
   scope.location.hash = '#market';
@@ -56,5 +60,5 @@ const run = code => vm.runInContext(code, scope);
   assert.equal(run('D.sourceVersion'), 'v2');
   assert.equal(run('renders'), 1);
   assert.equal(fields.refresh.disabled, false);
-  console.log('Passed: Dashboard manual refresh, automatic updates elsewhere, and pending-load navigation protection.');
+  console.log('Passed: Dashboard manual refresh, frozen Market Study, automatic updates elsewhere, and pending-load navigation protection.');
 })().catch(error => { console.error(error); process.exitCode = 1; });

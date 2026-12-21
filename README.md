@@ -45,6 +45,8 @@ The application opens on **Dashboard**: a dark, single-screen snapshot with four
 - `demand-data.js`: generated, reviewed monthly purchase/weather/model snapshot.
 - `data/`: purchase CSV, full-precision monthly weather, frozen calendar features, saved notebook tables and calendar-correction record.
 - `tools/build_demand.py`: offline data regeneration and forecast-calendar verification.
+- `market-study.js`, `market-study-data.js` and `market-study.css`: the isolated historical Market Study page, frozen research data and scoped native styling.
+- `tools/build_market_study.py`: reproducible adaptation of the reviewed study snapshot in `data/market-study-source.html`.
 - `hosted-source.js`: deployed snapshot loading, refresh and cached fallback.
 - `sync_sheets.py`: public Sheets validation and static build, including all interface assets.
 
@@ -59,6 +61,14 @@ Run `python -m unittest test_sync.py`, `node tests/test-analytics.cjs`, `node te
 The analytical regression suite covers Philippine-time interval boundaries, gaps/null values, signed schedules, price units, complete paired load-shift windows, negative prices, notebook outputs and both CSV export types. The interface refactor was also compared against the original code across 258 full-snapshot aggregations; results and the embedded notebook data matched. Browser checks cover navigation, all node/variable selectors, date presets, resolutions, map selection, chart readouts, definitions, calculator controls and exports at desktop, tablet and phone sizes.
 
 Charts support pointer inspection, tap-to-pin, arrow keys, Home/End and Escape. Definitions open only on click or Enter/Space. Demand uses saved notebook validation/earlier evaluation outputs and calendar-corrected 2027 forecasts. The original annual study remains archived in the embedded research payload for historical compatibility; it is no longer the Demand page.
+
+## Market Study
+
+**Market Study** appears immediately below Market and opens at `#study`. It is a native page with the same navigation rail, light theme and typography. It explains the generation/price-peak gap for 08STBAR_SS1 and regional Visayas generation across 23 August–20 November 2026: 2,159 complete hourly pairs and 89 complete days. The report excerpts and event annotations link to official IEMOP/ERC sources. A separate exploratory ERA5 temperature comparison retains its coverage, geographic-proxy caveats and adjustment method.
+
+This reviewed historical sample is independent of the live Market filters, current Sheet data and Demand forecasts. The page disables automatic refresh and hides live-data controls; hourly deployment copies the reviewed assets without recomputing the study. Supporting figures and methods remain expandable, and the beginner guide defines the main terms. On narrow screens, wide graphs scroll inside their own frames.
+
+To regenerate the native assets from the checked-in reviewed snapshot, run `python tools/build_market_study.py`. To deliberately replace the source, use `python tools/build_market_study.py --source PATH_TO_REVIEWED_HTML`. Run `node tests/test-study.cjs` afterward. The optional browser integration check is `node tools/check_study_browser.cjs` with Playwright on `NODE_PATH` and the site served at port 8771; `STUDY_TEST_URL` can target another base URL.
 
 ## Monthly energy purchase dashboard
 

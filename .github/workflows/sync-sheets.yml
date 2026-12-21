@@ -37,6 +37,7 @@ jobs:
           node tests/test-demand.cjs
           node tests/test-refresh.cjs
           node tests/test-theme.cjs
+          node tests/test-study.cjs
       - name: Validate and sync all seven Google Sheets tabs
         run: python sync_sheets.py
       - uses: actions/configure-pages@v5
