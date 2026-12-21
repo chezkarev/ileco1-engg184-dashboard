@@ -1,77 +1,41 @@
-/* Room for the larger site-wide typography, including narrow screens. */
-body { line-height:1.65; }
-.top,.top-actions,.panel-head,.dash-panel-title,.dash-legend { flex-wrap:wrap; }
-.top>div:first-child { min-width:0; }
-.top-actions { flex-shrink:1; }
-.badge { white-space:normal; }
-button,input,select { min-height:46px; }
-input[type=checkbox] { width:22px; height:22px; min-height:22px; }
-th,td { padding:13px 14px; }
-.smallgrid { grid-template-columns:minmax(0,1fr); }
-.purchase-chart { height:330px; }
-.purchase-chart.large { height:410px; }
+/* Larger type is confined to Demand. Other routes use the original site layout. */
+.app[data-active-view=demand] .main { font-size:20px; line-height:1.65; }
+.app[data-active-view=demand] .top,
+.app[data-active-view=demand] .top-actions,
+#demandView .panel-head { flex-wrap:wrap; }
+.app[data-active-view=demand] .top>div:first-child { min-width:0; }
+.app[data-active-view=demand] .top-actions { flex-shrink:1; }
+.app[data-active-view=demand] h1 { font-size:38px; }
+.app[data-active-view=demand] .eyebrow { font-size:18px; }
+.app[data-active-view=demand] .subtitle { font-size:20px; }
+.app[data-active-view=demand] .badge { font-size:18px; white-space:normal; }
+.app[data-active-view=demand] .top-actions button { font-size:19px; min-height:46px; }
+.app[data-active-view=demand] .footer { font-size:18px; }
+#demandView button,#demandView input,#demandView select { min-height:46px; }
+#demandView input[type=checkbox] { width:22px; height:22px; min-height:22px; }
+#demandView .feature-label,#demandView .demand-legend { font-size:18px; }
+#demandView .chart-inspector,#demandView .chart-inspector strong { font-size:18px; }
+body:has(.app[data-active-view=demand]) .concept-definition,
+body:has(.app[data-active-view=demand]) .concept-definition strong { font-size:18px; }
+#demandView .purchase-chart { height:330px; }
+#demandView .purchase-chart.large { height:410px; }
 #purchaseCards { grid-template-columns:repeat(4,minmax(225px,1fr)); overflow-x:auto; align-items:stretch; padding-bottom:4px; }
-.purchase-cards .card { display:flex; flex-direction:column; }
-.purchase-cards .label { min-height:3.3em; }
-.purchase-cards .value { white-space:normal; }
-.purchase-cards .foot { margin-top:auto; padding-top:6px; }
-.purchase-tabs button { line-height:1.5; }
-.purchase-filters select { min-height:46px; }
-.purchase-config { gap:26px 32px; }
-.purchase-vintage { flex-shrink:0; }
-.network-station-hint { height:auto; min-height:76px; }
-html[data-theme] .app[data-active-view] { grid-template-columns:248px minmax(0,1fr); }
-html[data-theme] .app[data-active-view] .rail { width:248px; overflow-y:auto; padding-bottom:135px; }
-html[data-theme] .app[data-active-view] .rail-brand { padding-left:8px; padding-right:8px; }
-html[data-theme] .app[data-active-view] .rail-brand>small { white-space:normal; }
-html[data-theme] .app[data-active-view=dashboard] { height:auto; min-height:100dvh; overflow:visible; }
-html[data-theme] .app[data-active-view=dashboard] .main { height:auto; display:block; overflow:visible; }
-html[data-theme] .app[data-active-view=dashboard] .top { margin-bottom:20px; }
-html[data-theme] .app[data-active-view=dashboard] .connection { min-height:65px; margin-bottom:20px; }
-html[data-theme] .app[data-active-view=dashboard] #dashboardView { display:block; }
-html[data-theme] .app[data-active-view=dashboard] .overview-summary { grid-template-columns:repeat(2,minmax(0,1fr)); margin-bottom:22px; }
-html[data-theme] .app[data-active-view=dashboard] .overview-stat { min-height:150px; padding:18px; }
-html[data-theme] .app[data-active-view=dashboard] .overview-stat small { white-space:normal; }
-html[data-theme] .app[data-active-view=dashboard] .dash-grid { grid-template-columns:repeat(2,minmax(0,1fr)); grid-template-rows:none; grid-auto-rows:minmax(390px,auto); gap:20px; }
-html[data-theme] .app[data-active-view=dashboard] .dash-grid>.dash-panel { grid-area:auto; }
-html[data-theme] .app[data-active-view=dashboard] .dash-grid>.dash-buses { grid-column:1/-1; }
-html[data-theme] .app[data-active-view=dashboard] .dash-panel-title { min-height:60px; gap:8px 12px; }
-html[data-theme] .app[data-active-view=dashboard] .dash-panel-title>span { white-space:normal; }
-html[data-theme] .app[data-active-view=dashboard] .overview-chart { min-height:260px; }
-html[data-theme] .app[data-active-view=dashboard] .dash-map-body { grid-template-rows:minmax(290px,1fr) auto; }
-html[data-theme] .app[data-active-view=dashboard] .dash-supplier-body { padding:18px; gap:12px; }
-html[data-theme] .app[data-active-view=dashboard] .supplier-list { grid-template-columns:minmax(0,1fr); gap:10px; }
-html[data-theme] .app[data-active-view=dashboard] .latest-bus-prices { padding:12px 18px; }
-html[data-theme] .app[data-active-view=dashboard] .latest-bus-row { min-height:50px; gap:8px; }
-html[data-theme] .app[data-active-view=dashboard] .dash-footnote { margin-top:20px; flex-wrap:wrap; }
-@media(max-width:1100px) {
- .top { align-items:flex-start; }
- .content { grid-template-columns:minmax(0,1fr); }
- .filters-secondary { grid-template-columns:repeat(2,minmax(0,1fr)); }
- html[data-theme] .app[data-active-view=dashboard] .dash-grid { grid-template-columns:minmax(0,1fr); }
- html[data-theme] .app[data-active-view=dashboard] .dash-grid>.dash-buses { grid-column:auto; }
-}
+#purchaseCards .card { display:flex; flex-direction:column; }
+#purchaseCards .label { min-height:3.3em; }
+#purchaseCards .value { white-space:normal; }
+#purchaseCards .foot { margin-top:auto; padding-top:6px; }
+#demandView .purchase-tabs button { line-height:1.5; }
+#demandView .purchase-filters select { min-height:46px; }
+#demandView .purchase-config { gap:26px 32px; }
+#demandView .purchase-vintage { flex-shrink:0; }
 @media(max-width:760px) {
- html[data-theme] .app[data-active-view],html[data-theme] .app[data-active-view=dashboard] { display:block; }
- html[data-theme] .app[data-active-view] .rail { display:block; width:100%; height:auto; padding:12px; overflow:visible; position:relative; }
- html[data-theme] .app[data-active-view] .rail-brand { padding:0 0 12px; grid-template-columns:44px auto; gap:8px; }
- html[data-theme] .app[data-active-view] .rail-brand .ileco-logo { width:42px; height:44px; }
- html[data-theme] .app[data-active-view] .rail-nav.primary { display:grid; grid-template-columns:repeat(2,minmax(0,1fr)); gap:6px; }
- html[data-theme] .app[data-active-view] .rail-nav.primary button { flex-direction:row; justify-content:flex-start; padding:12px; min-height:48px; }
- html[data-theme] .app[data-active-view] .rail-nav.secondary { display:flex; position:static; gap:12px; margin:10px 0 0; padding:0; }
- html[data-theme] .app[data-active-view] .rail-nav.secondary button { width:auto; padding:8px 12px; min-height:44px; }
- html[data-theme] .app[data-active-view] .reference-label,html[data-theme] .app[data-active-view] .rail-landscape { display:none; }
- html[data-theme] .app[data-active-view] .main { padding:18px 12px; }
- .purchase-cards,.weather-summary,.cards { grid-template-columns:minmax(0,1fr); }
- .purchase-vintage { white-space:normal; }
- .purchase-intro { align-items:flex-start; flex-direction:column; }
- .purchase-chart { height:315px; }
- .purchase-chart.large { height:360px; }
- .purchase-controls label,.purchase-filters label { width:100%; min-width:0; }
- .purchase-config { grid-template-columns:minmax(0,1fr); }
- .top-actions { width:100%; justify-content:flex-start; }
- .filters-secondary { grid-template-columns:minmax(0,1fr); }
- html[data-theme] .app[data-active-view=dashboard] .overview-summary { grid-template-columns:minmax(0,1fr); }
- html[data-theme] .app[data-active-view=dashboard] .latest-bus-row { grid-template-columns:1fr auto; }
- html[data-theme] .app[data-active-view=dashboard] .latest-bus-row .metric-change { grid-column:1/-1; grid-row:auto; }
+ .app[data-active-view=demand] .top { align-items:flex-start; }
+ .app[data-active-view=demand] .top-actions { width:100%; justify-content:flex-start; }
+ #demandView .weather-summary { grid-template-columns:minmax(0,1fr); }
+ #demandView .purchase-vintage { white-space:normal; }
+ #demandView .purchase-intro { align-items:flex-start; flex-direction:column; }
+ #demandView .purchase-chart { height:315px; }
+ #demandView .purchase-chart.large { height:360px; }
+ #demandView .purchase-controls label,#demandView .purchase-filters label { width:100%; min-width:0; }
+ #demandView .purchase-config { grid-template-columns:minmax(0,1fr); }
 }

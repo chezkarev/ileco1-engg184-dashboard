@@ -108,7 +108,7 @@ const MonthlyDemand = (() => {
     $('purchaseCorrectionNote').textContent='Calendar correction: the notebook’s energy history stops in November 2026. The 2027 SARIMAX calculation now forecasts the December bridge before January–December 2027; Log-Linear also includes that elapsed month. The SARIMAX 2027 annual total changes from '+num(correction[SARIMA].originalAnnualMWh)+' to '+num(correction[SARIMA].correctedAnnualMWh)+' MWh. Saved validation results and earlier evaluations are retained. Original-model reproduction differs by at most '+num(correction[SARIMA].baselineMaximumDifferenceMWh,3)+' MWh per month in the recorded runtime.';
   }
   function line(id,series,settings={}) {
-    drawAnalyticalSeries(id,series,{unit:'MWh',decimals:0,markers:true,...settings});
+    drawAnalyticalSeries(id,series,{unit:'MWh',decimals:0,markers:true,largeText:true,...settings});
   }
   function renderActual() {
     const models=selectedModels(), primary=models[0], year=Number($('purchaseYear').value), scenario=$('purchaseScenario').value;
